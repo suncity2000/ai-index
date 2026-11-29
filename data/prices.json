@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T10:05:02.386Z",
+  "last_updated": "2026-11-29T10:06:36.612Z",
   "source": "OpenRouter API",
   "models": [
     {
@@ -421,8 +421,8 @@
     {
       "id": "deepseek/deepseek-r1-0528",
       "name": "DeepSeek: R1 0528",
-      "price_1m_input": 0.57,
-      "price_1m_output": 2.29,
+      "price_1m_input": 0.5,
+      "price_1m_output": 2.18,
       "context_length": 163840,
       "top_provider": true
     },
@@ -1075,14 +1075,6 @@
       "top_provider": true
     },
     {
-      "id": "openai/gpt-oss-20b",
-      "name": "OpenAI: gpt-oss-20b",
-      "price_1m_input": 0.03,
-      "price_1m_output": 0.13,
-      "context_length": 131072,
-      "top_provider": true
-    },
-    {
       "id": "openai/gpt-6-luna-pro:batch",
       "name": "OpenAI: GPT-6 Luna Pro (batch)",
       "price_1m_input": 0.05,
@@ -1125,6 +1117,14 @@
     {
       "id": "openai/gpt-oss-safeguard-20b",
       "name": "OpenAI: gpt-oss-safeguard-20b",
+      "price_1m_input": 0.08,
+      "price_1m_output": 0.3,
+      "context_length": 131072,
+      "top_provider": true
+    },
+    {
+      "id": "openai/gpt-oss-20b",
+      "name": "OpenAI: gpt-oss-20b",
       "price_1m_input": 0.08,
       "price_1m_output": 0.3,
       "context_length": 131072,
@@ -1931,19 +1931,19 @@
       "top_provider": true
     },
     {
+      "id": "qwen/qwen3.5-9b",
+      "name": "Qwen: Qwen3.5-9B",
+      "price_1m_input": 0.08,
+      "price_1m_output": 0.11,
+      "context_length": 262144,
+      "top_provider": true
+    },
+    {
       "id": "qwen/qwen3-32b",
       "name": "Qwen: Qwen3 32B",
       "price_1m_input": 0.08,
       "price_1m_output": 0.28,
       "context_length": 131072,
-      "top_provider": true
-    },
-    {
-      "id": "qwen/qwen3.5-9b",
-      "name": "Qwen: Qwen3.5-9B",
-      "price_1m_input": 0.09,
-      "price_1m_output": 0.13,
-      "context_length": 262144,
       "top_provider": true
     },
     {
