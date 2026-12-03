@@ -1,9 +1,33 @@
 {
-  "last_updated": "2026-12-02T06:31:15.284Z",
+  "last_updated": "2026-12-03T10:58:03.378Z",
   "news": [
     {
+      "title": "경기도, ‘경기 인공지능(AI) 클러스터 커넥트 데이’ 2일 개최",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KX1VSaWlfZGUtSFV1QUhVbkZEdjcyNTFGWHRwbG94bjRCcXBvVVVTNjVFbS1nYVVVQnhsOW1nQlNsU1c0QmY0dFlUWG90d3duTGhqRGU5ZFM3MDBvU2FCNHMycUZwUndQNEZJbg?oc=5",
+      "source": "로봇신문",
+      "date": "Thu, 03 Dec 2026 04:50:12 GMT"
+    },
+    {
+      "title": "인공지능(AI) 독서 로봇",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YbFItRTRBVC1qTUhtcmN3ZmtiTGthTG9PaW9kOEhPb1JabF9ObE1pZXhXZzc2VWY4VU8wUVlyeDY5MVNFNXZUaUJHMXAyUWZEdVo2WVpNVGRFM0xoTFdYYtIBYEFVX3lxTE5YbFItRTRBVC1qTUhtcmN3ZmtiTGthTG9PaW9kOEhPb1JabF9ObE1pZXhXZzc2VWY4VU8wUVlyeDY5MVNFNXZUaUJHMXAyUWZEdVo2WVpNVGRFM0xoTFdYYg?oc=5",
+      "source": "연합뉴스",
+      "date": "Thu, 03 Dec 2026 03:57:52 GMT"
+    },
+    {
+      "title": "부산시, 인공지능 기본 조례 시행…글로벌 AI 허브 유치 기반 마련",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84ajVSZ1VOZUl5c1lvX21sby1ZWFF3SDAwbklwWER4QzNucGtBc1FaUjJpNkg3Tm4yRjdkcUllSFl3SlczQUdOVUw4aThDaktrM05vNnozWVBfdndtWTQtUXNoQ0J3NFQ1QzUyM3RURWvSAXBBVV95cUxPOGo1UmdVTmVJeXNZb19tbG8tWVhRd0gwMG5JcFhEeEMzbnBrQXNRWlIyaTZIN05uMkY3ZHFJZUhZd0pXM0FHTlVMOGk4Q2pLazNObzZ6M1lQX3Z3bVk0LVFzaENCdzRUNUM1MjN0VEVr?oc=5",
+      "source": "전기신문",
+      "date": "Wed, 02 Dec 2026 23:57:21 GMT"
+    },
+    {
+      "title": "인공지능(AI)시대, 우리 아이 진로역량 부모가 함께 키운다",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51N2hYYklka2xPSl9QbW4wZFkxYTg0RzE3XzRkU2Vzd1lXSUlfQU9zVi1sMXNLTU9lbjZwWHdPd2d3akxUNzdJNndZRUNMR2o1czh6MmU3b19WdzRuMGwtQkszQTlUVVE?oc=5",
+      "source": "세종의소리",
+      "date": "Wed, 02 Dec 2026 06:35:26 GMT"
+    },
+    {
       "title": "[심층분석] 조직 복원과 생성형 AI 혁신의 경계와 규제·산업 충돌",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jd0IycEhMOFFQZ3NrM25HU0dyNW1CWFpyNDZrUWdLOE1Ba3V6RWFMNUVpWkdORnFSMkdNNkpET0JvblBIaEFVemk3SG90MUxzb01taURzQmtDMGM?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FZTRpVVBEd1I3dWFJM21UMkdBR2w3YWR5REdKanVXOEFlQ0J3Y0lJQTRlOTdSeFY2c2E2ZWI0RkNHZ2dlWm4wVXJnNlM3cko0Nm5Na3RVMjh3WEFXY0dBZw?oc=5",
       "source": "데일리연합",
       "date": "Wed, 02 Dec 2026 02:40:02 GMT"
     },
@@ -14,10 +38,16 @@
       "date": "Wed, 02 Dec 2026 00:30:00 GMT"
     },
     {
-      "title": "챗GPT, 국내 주간 활성 이용자 1년 새 40%↑...파일 분석까지 확산",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzUnZIRzBMby1hRnVpSEdBQV94dWpOdWRQSFZTeDdKTHlwV3dOd3dqMi1zR0lSTkZfN185QVVrU1FVei1La2dhRms0RVdTdHBDbWYzeHBRSUh3RDVSZmI0?oc=5",
-      "source": "헬로티",
-      "date": "Tue, 01 Dec 2026 04:57:36 GMT"
+      "title": "더 많은 사용자가 ChatGPT에서 dot을 만납니다",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rc1ZmZXpMeVRtUThiQV9UQ1pwckpYeEpZN0dneVNsZFlpdWp5WGlBYU45LUgxRVBoRnFxRmlBMWstc29IeTktYjlaWnREVEZmcTI2dy1GQXRMTWN4NUZtTFotZ1ZlWmllQUVGQzU0VFpKczh5eW9LenFnWQ?oc=5",
+      "source": "OpenAI",
+      "date": "Tue, 01 Dec 2026 19:09:48 GMT"
+    },
+    {
+      "title": "“생성형 AI 모바일 트래픽 비중, 18개월 새 5배↑…챗GPT 70%”",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41OTQ4OGNBakJoS0pkeW55QXpsQnJXQlVRQWtib1lwRzQzWnRNOEZrY2pMN25XNnU3anl6LXFHZm4wM0JSRk52bjVQZHZVNjRrM0FDNm9tMERDQWdpZDlQa0hhOWFLdUxK?oc=5",
+      "source": "아이티데일리",
+      "date": "Tue, 01 Dec 2026 09:27:39 GMT"
     },
     {
       "title": "포천시, 공직자 대상 ‘인공지능(AI) 이해·활용(리터러시) 및 바이브코딩’ 교육 실시",
@@ -32,12 +62,6 @@
       "date": "Mon, 30 Nov 2026 14:19:09 GMT"
     },
     {
-      "title": "소비자의 인공지능(AI) 역량 첫 진단, 평가·활용 역량 낮고 10명 중 7명 거래·정보 문제를 경험",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0taG1yY24yNnMxRnN6d2tZZVd5ZGZaNkRtdUY1eV9QaG1oaXg5ZmkyNmIwSVZ3MGplVGxNUDdSX0JXckM0dUVraHIza0xDM21SLWlHQVRoaG1tTmd2cC12WDAtUGdGTlhUZm1LLVFyMTQ?oc=5",
-      "source": "경찰뉴스24",
-      "date": "Mon, 30 Nov 2026 14:02:43 GMT"
-    },
-    {
       "title": "챗GPT 4주년 맞아…파일 분석 넘어 AI 에이전트 활용 확대",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9maTBJWGs5Sk5RRlVqLXcwSXRXRG9yeE5pOGc2SHo2WnJaM0VZS3F0Y1R0Y21tdzFXQ3ZrUW1qM0Zrc08zNkZiMzFtZl90UlJXcXhJMmVvb2kwVDVYOVBhZm1QTG1TaVVM?oc=5",
       "source": "테크월드",
@@ -48,30 +72,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGTW41SDhwYzlUcTkzb3BqWnpkc1dReG5TRXN4bEdfVW9uM2VKMllKUnRGSTY5cUc1ZTkzSk9RNHVWbjJoRGo1SHdaeVZ5WFlaejdlU3BvVzJPZWh6Rm9qTTgxYVg?oc=5",
       "source": "매일일보",
       "date": "Mon, 30 Nov 2026 08:20:45 GMT"
-    },
-    {
-      "title": "OpenAI가 ChatGPT에서 GPT-6.2 사용량 제한 계산 방식을 변경했습니다.",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOWtIOGZLa05MNENTUjYwNmpJb1pEekl5NkM0amoxem82UU1pNFFOaXpnSWtPT1h4Q1VIV01KNkVhdFZzMDVRekhtSXEwNDJOWGtnOENJVlhNakpwQzV6aElJX1o1LWpUUUg0UlhETU4wU1J1OXlwN1k2SXhyRmdkekRyUmF0bTREZU82VzdocHd6Zw?oc=5",
-      "source": "Vietnam.vn",
-      "date": "Mon, 30 Nov 2026 07:35:34 GMT"
-    },
-    {
-      "title": "챗GPT 4주년…韓, AI 에이전트 ‘닷츠’ 이용자 세계 3위",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zTER3eWlqVVMzdEg4WS02X0F1OG8xd2RhdFJCQVFkWkdNTXVOb0ItR193UVNDbGNoUmpwMVg5Zk9HUFZyNHk2TW1DeG91RkVzVUNuMWRGTmRGblVLMm1aVW5sY2Y5dFNqWFIzYlgzX3jSAXRBVV95cUxPbE1PclVDQlZDOG9sOW5Sa1JRaWtuOEpWZFluOTFMdi1tU3RZdnp0N29oMDBvNG5INjJ3V2Z5R3p3Rkd1TlRncGJ6eThnVTBxeDhzUmo5enFERzd5blF6Q0xtcTlZQUw3Y29OcU5YTXlzbVZodA?oc=5",
-      "source": "IT조선",
-      "date": "Mon, 30 Nov 2026 06:53:49 GMT"
-    },
-    {
-      "title": "법제처, 777만 건 법령정보 AI에 개방…생성형 AI가 직접 검색·활용",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RVFZsY29tbVJRNDA1cFJTeGwwWEVfNEpfT3NIeDFhbkh6VTZzdnByU2JLVjA5S29zMHNSbkhCSUF1R2tGMUlNWXo5ZVhFSFRfUkhrS1otZlpBdkZLQnRRN1BqeXVWT2c?oc=5",
-      "source": "인공지능신문",
-      "date": "Mon, 30 Nov 2026 04:05:22 GMT"
-    },
-    {
-      "title": "교육부, 학교에서 시작된 인공지능(AI) 교육의 변화, 전국으로 확산한다",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kY05mYUV5SnZxSkZVUHU1Xy1lcEljb3FFTVY5WGhyRE5mZ1h1UzczMU9kQkpvUEY2aXRrWGVlVkw2cmhUR01IRl9NYlRkWkUwUC1vUkxkeTlaNEhyNXM2V0lFSQ?oc=5",
-      "source": "대한민국교육신문",
-      "date": "Mon, 30 Nov 2026 02:43:58 GMT"
     }
   ]
 }
