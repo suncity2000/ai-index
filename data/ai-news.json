@@ -1,6 +1,42 @@
 {
-  "last_updated": "2026-12-03T10:58:03.378Z",
+  "last_updated": "2026-12-04T17:42:18.800Z",
   "news": [
+    {
+      "title": "중랑구, 인공지능(AI) 서로 가르치고 배운다",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93VHdndDFUX3N2dE1UV2NhdzFXalh1NkJfWVdJVnBZcUtDZEpoSFdJVTRYeUF6bzBJVHZaaUpHSzFOc19fNTZOODFOZnU3UDJnNmI0U0dzTU9Cd0pJWWpoM213U2xEVVA5ajlCdkJ2aw?oc=5",
+      "source": "서울시티",
+      "date": "Fri, 04 Dec 2026 11:01:21 GMT"
+    },
+    {
+      "title": "유럽 은행 99%가 인공지능 쓴다…유럽은행감독청, 특정 AI 기술 공급업체 의존에 경고",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12OWV5SGljYkNUZEN4d19Wb2g1dnptX3A5d3dsblVKLVd2YlNrQ2YxRXNoYzEtcnpXcUhiMjFEVXhZU3hwUGFfQ1pCOWJQTWtCMkwzNlJGY1dWZ2ZjQlYxQWxJemljOGc?oc=5",
+      "source": "인공지능신문",
+      "date": "Fri, 04 Dec 2026 09:02:49 GMT"
+    },
+    {
+      "title": "김포시, 평생학습 관계자 대상 인공지능（AI） 활용 역량강화 교육 성료",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jZEtObzE1WEswaVd1NTFQbVJobmFySUlSbS03c2dpUkxtUHp2ZTFOWjJmWk96bXRjZnQ5NTN3UXJ3aTZPR0NObGx6V2s1cXFoOEM5NWpTZWUwV1QzMkZ6cFhBTGliQdIBakFVX3lxTFBnSlZnblJYNVVfY2swa2dBUUhCakRUcklWOVYzd2tfUW1CcklyWkNrX3gtWVFVMG9zTG53Z0E1LUFyUnNicjBvN1FQRnF0djh2QzIweDl2YlpBNXA5N3MyY3ZZTkpHbUxRdnc?oc=5",
+      "source": "새한일보",
+      "date": "Fri, 04 Dec 2026 07:16:14 GMT"
+    },
+    {
+      "title": "학교부터 대학까지 AI 인재양성 체계 구축…생성형 AI 활용 기준도 마련",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rd3YxczNGaDJWRXl5NnRBQzNEYVFUa2tnQVA3dVZRR0laMnNRRElUbHViYmRHYVFYX2cwTnkxX2xrZjlHMlNSLXpmS3lwRWc2RnpLWjJUanhUTnBmTW9pekh3?oc=5",
+      "source": "경기신문",
+      "date": "Fri, 04 Dec 2026 06:41:52 GMT"
+    },
+    {
+      "title": "“AI 한계·위험성 알고 쓰자”…초중고 ‘생성형 AI 활용 안내서’ 연내 배포",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52VjRQeHVNWk40bnpneV9Lbm5mTTZxOUlvOVloVnRZUXRyY0pELU1Kbk5QTFd0Q2dXZWVRdGZGcmNLaUQzWksxOWhSNGwwOWJwaGlIVG5XOG1XMzFpV21XWmVnM09sVWhaSVE?oc=5",
+      "source": "한겨레",
+      "date": "Fri, 04 Dec 2026 02:45:00 GMT"
+    },
+    {
+      "title": "OpenAI가 무료 ChatGPT 사용자들에게 어려움을 주기 시작했습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRkhSbmZrMVN1ejVKb09mZHRYREdqVTI5UmNDMWktRWtfN2hTeE42RHJpTDNNaGJfRmJZOVJIbUpTSGh3TllmbE94WkxneDJrSzdOdFBRVWJRSzU2Qy11MVdvWGFjdTNnay02ZW1hUEU1d1VKM0NLNlBxa1ZFNG5saEV3?oc=5",
+      "source": "Vietnam.vn",
+      "date": "Thu, 03 Dec 2026 13:16:32 GMT"
+    },
     {
       "title": "경기도, ‘경기 인공지능(AI) 클러스터 커넥트 데이’ 2일 개최",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KX1VSaWlfZGUtSFV1QUhVbkZEdjcyNTFGWHRwbG94bjRCcXBvVVVTNjVFbS1nYVVVQnhsOW1nQlNsU1c0QmY0dFlUWG90d3duTGhqRGU5ZFM3MDBvU2FCNHMycUZwUndQNEZJbg?oc=5",
@@ -8,10 +44,16 @@
       "date": "Thu, 03 Dec 2026 04:50:12 GMT"
     },
     {
-      "title": "인공지능(AI) 독서 로봇",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YbFItRTRBVC1qTUhtcmN3ZmtiTGthTG9PaW9kOEhPb1JabF9ObE1pZXhXZzc2VWY4VU8wUVlyeDY5MVNFNXZUaUJHMXAyUWZEdVo2WVpNVGRFM0xoTFdYYtIBYEFVX3lxTE5YbFItRTRBVC1qTUhtcmN3ZmtiTGthTG9PaW9kOEhPb1JabF9ObE1pZXhXZzc2VWY4VU8wUVlyeDY5MVNFNXZUaUJHMXAyUWZEdVo2WVpNVGRFM0xoTFdYYg?oc=5",
-      "source": "연합뉴스",
-      "date": "Thu, 03 Dec 2026 03:57:52 GMT"
+      "title": "부산시, 인공지능 기본 조례 시행… AI 대전환 본격 추진",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBERTBVUjBXQnpQOVBhUEI5d29OWGRLeFpuZ2hSMHlrQWg0Y2xOZmdFdXRJaVFKWnhxTENLREQ5NjVBUEl0RUt5dklUNk1jT1g3WGlRWHlmTEUwM3R1QnNMNHE4M1ZHMEp2eFZjRF9UNDlJdU1FdkdPS2VB0gF_QVVfeXFMUHVTbnZXblFwNkowaHE4aGlHR05rUl9yRlliRzVjYkpzWWhrR0xxblNTdTJ3TVZlNUFXc3lkaC1sSXJVYWJXUUVmUEhiQkVFamp6UFN4UGJUdzg5Mk5Fdkg4RVd1bzdTZHVIa3I1NWxoRk1nU2NmZnlKRG9PZ0RnSQ?oc=5",
+      "source": "뉴데일리",
+      "date": "Thu, 03 Dec 2026 02:22:00 GMT"
+    },
+    {
+      "title": "식약처, 인공지능(AI) 도입 '의약품 허가ㆍ심사 기간' 단축 기대",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OOTl0OXZJRGlreWoxRm1YdDlabFJuTWR2aFB3NXhVWDc1OTdvdWRyMWhRVi1MUy1DbnR4R3g2OVpVWU9aNGdEZlcyYVpoRmtvZnhPa1hlNHM2TzN5NzVTeVl3TGU0UndB?oc=5",
+      "source": "의약뉴스",
+      "date": "Thu, 03 Dec 2026 01:03:56 GMT"
     },
     {
       "title": "부산시, 인공지능 기본 조례 시행…글로벌 AI 허브 유치 기반 마련",
@@ -20,58 +62,16 @@
       "date": "Wed, 02 Dec 2026 23:57:21 GMT"
     },
     {
-      "title": "인공지능(AI)시대, 우리 아이 진로역량 부모가 함께 키운다",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51N2hYYklka2xPSl9QbW4wZFkxYTg0RzE3XzRkU2Vzd1lXSUlfQU9zVi1sMXNLTU9lbjZwWHdPd2d3akxUNzdJNndZRUNMR2o1czh6MmU3b19WdzRuMGwtQkszQTlUVVE?oc=5",
-      "source": "세종의소리",
-      "date": "Wed, 02 Dec 2026 06:35:26 GMT"
-    },
-    {
-      "title": "[심층분석] 조직 복원과 생성형 AI 혁신의 경계와 규제·산업 충돌",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FZTRpVVBEd1I3dWFJM21UMkdBR2w3YWR5REdKanVXOEFlQ0J3Y0lJQTRlOTdSeFY2c2E2ZWI0RkNHZ2dlWm4wVXJnNlM3cko0Nm5Na3RVMjh3WEFXY0dBZw?oc=5",
-      "source": "데일리연합",
-      "date": "Wed, 02 Dec 2026 02:40:02 GMT"
-    },
-    {
-      "title": "국민 인공지능 이름 '모두의 AI'로 확정…이달 15일에 나온다",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZaDV5OWVJVUxfdndnUDZrakp2LWthMGdJOTVJTmZVU1pCSmxTX1dYZXphZUE2MmZVVEJjeUJvcGZzXzlTUWlVeHRMOVlkSXNNbHNMbE5qRmdfeWpLMmdFX0VjOXZoWHNCcGxOX09wSlE?oc=5",
-      "source": "연합인포맥스",
-      "date": "Wed, 02 Dec 2026 00:30:00 GMT"
+      "title": "부산시, 인공지능 기본조례 시행…AI 산업 생태계 조성",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWVTBTM2NUTjhGLUwtTDJnMzBHblNfVWs5bFNzVXFhRS12VExWS2ttQ3lKT0hIWWpJXzdNa05UYW5uZ1I2U1cybFE1TkwzNy1yZ3hZZUd2dU9yUTDSAWBBVV95cUxPSTcyTlZ5RDYyX2V4RXBQRUt4VkUyN0Zpa09KN3dNOWZfdzh4S2dnSlByUmQ2NFZOM2JVcy1pMTItbHF6dGFlaTVhRzlDMl9VMTN2TDN3MF9zV3hmTTZSc18?oc=5",
+      "source": "연합뉴스",
+      "date": "Wed, 02 Dec 2026 22:58:14 GMT"
     },
     {
       "title": "더 많은 사용자가 ChatGPT에서 dot을 만납니다",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rc1ZmZXpMeVRtUThiQV9UQ1pwckpYeEpZN0dneVNsZFlpdWp5WGlBYU45LUgxRVBoRnFxRmlBMWstc29IeTktYjlaWnREVEZmcTI2dy1GQXRMTWN4NUZtTFotZ1ZlWmllQUVGQzU0VFpKczh5eW9LenFnWQ?oc=5",
       "source": "OpenAI",
-      "date": "Tue, 01 Dec 2026 19:09:48 GMT"
-    },
-    {
-      "title": "“생성형 AI 모바일 트래픽 비중, 18개월 새 5배↑…챗GPT 70%”",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41OTQ4OGNBakJoS0pkeW55QXpsQnJXQlVRQWtib1lwRzQzWnRNOEZrY2pMN25XNnU3anl6LXFHZm4wM0JSRk52bjVQZHZVNjRrM0FDNm9tMERDQWdpZDlQa0hhOWFLdUxK?oc=5",
-      "source": "아이티데일리",
-      "date": "Tue, 01 Dec 2026 09:27:39 GMT"
-    },
-    {
-      "title": "포천시, 공직자 대상 ‘인공지능(AI) 이해·활용(리터러시) 및 바이브코딩’ 교육 실시",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjUmhsVW1MZkdwU2pSVXprYjQ0SU1kVUpvckM1R2I4Vy1YanloUkJsZGRzQ1hKS1hJWE1RTTJMeVhXc056WmkzNXBqRDFZX0JSRDhQUG9qcnR3U1RxeXBEM1Voa19QbDZhYUtXU3hvN0lOclVUSVNELQ?oc=5",
-      "source": "포천신문",
-      "date": "Tue, 01 Dec 2026 01:22:00 GMT"
-    },
-    {
-      "title": "챗GPT 공개 4주년, 답을 주는 AI에서 일을 맡기는 AI 에이전트로 진화",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JaTA1U1J0VmNRMnFJOURxaDZ0emJIczlvZzdOSUJFbUN4a3FzUEprMUZiaTUwc1BSZExFUFpCaDV2aE1nSjBvYmRWZUdlNVF3dzYzQ3FrYV9RYmNXd3ExcXZjU2pXMmVJWE9sUkxMMG9uc3dHZTFVZDdMWEdHNXPSAX9BVV95cUxPSWkwNVNSdFZjUTJxSTlEcWg2dHpiSHM5b2c3TklCRW1DeGtxc1BKazFGYmk1MHNQUmRMRVBaQmg1dmhNZ0owb2JkVmVHZTVRd3c2M0Nxa2FfUWJjV3dxMXF2Y1NqVzJlSVhPbFJMTDBvbnN3R2UxVWQ3TFhHRzVz?oc=5",
-      "source": "테크수다",
-      "date": "Mon, 30 Nov 2026 14:19:09 GMT"
-    },
-    {
-      "title": "챗GPT 4주년 맞아…파일 분석 넘어 AI 에이전트 활용 확대",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9maTBJWGs5Sk5RRlVqLXcwSXRXRG9yeE5pOGc2SHo2WnJaM0VZS3F0Y1R0Y21tdzFXQ3ZrUW1qM0Zrc08zNkZiMzFtZl90UlJXcXhJMmVvb2kwVDVYOVBhZm1QTG1TaVVM?oc=5",
-      "source": "테크월드",
-      "date": "Mon, 30 Nov 2026 08:25:44 GMT"
-    },
-    {
-      "title": "양평군, 인공지능(AI) 시대 공직자 '교육 혁신'과 '문제 해결 역량' 강조",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGTW41SDhwYzlUcTkzb3BqWnpkc1dReG5TRXN4bEdfVW9uM2VKMllKUnRGSTY5cUc1ZTkzSk9RNHVWbjJoRGo1SHdaeVZ5WFlaejdlU3BvVzJPZWh6Rm9qTTgxYVg?oc=5",
-      "source": "매일일보",
-      "date": "Mon, 30 Nov 2026 08:20:45 GMT"
+      "date": "Wed, 02 Dec 2026 21:12:29 GMT"
     }
   ]
 }
