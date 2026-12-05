@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T03:00:50.950Z",
+  "last_updated": "2026-12-05T10:27:36.470Z",
   "source": "OpenRouter API",
   "models": [
     {
@@ -227,6 +227,30 @@
       "top_provider": true
     },
     {
+      "id": "anthropic/claude-mythos-5.2",
+      "name": "Anthropic: Claude Mythos 5.2",
+      "price_1m_input": 8,
+      "price_1m_output": 40,
+      "context_length": 1000000,
+      "top_provider": true
+    },
+    {
+      "id": "anthropic/claude-mythos-5",
+      "name": "Anthropic: Claude Mythos 5",
+      "price_1m_input": 10,
+      "price_1m_output": 50,
+      "context_length": 1000000,
+      "top_provider": true
+    },
+    {
+      "id": "anthropic/claude-mythos-5.1",
+      "name": "Anthropic: Claude Mythos 5.1",
+      "price_1m_input": 10,
+      "price_1m_output": 50,
+      "context_length": 1000000,
+      "top_provider": true
+    },
+    {
       "id": "anthropic/claude-fable-5.1",
       "name": "Anthropic: Claude Fable 5.1",
       "price_1m_input": 10,
@@ -347,6 +371,14 @@
       "top_provider": true
     },
     {
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "name": "DeepSeek: DeepSeek V4 Pro 0813",
+      "price_1m_input": 0.13,
+      "price_1m_output": 4.4,
+      "context_length": 1048576,
+      "top_provider": true
+    },
+    {
       "id": "deepseek/deepseek-v4-flash-vision-exp",
       "name": "DeepSeek: DeepSeek V4 Flash Vision Exp",
       "price_1m_input": 0.22,
@@ -374,7 +406,7 @@
       "id": "deepseek/deepseek-v3.2",
       "name": "DeepSeek: DeepSeek V3.2",
       "price_1m_input": 0.26,
-      "price_1m_output": 0.38,
+      "price_1m_output": 0.8,
       "context_length": 163840,
       "top_provider": true
     },
@@ -403,18 +435,18 @@
       "top_provider": true
     },
     {
-      "id": "deepseek/deepseek-v4-pro-0813",
-      "name": "DeepSeek: DeepSeek V4 Pro 0813",
-      "price_1m_input": 0.29,
-      "price_1m_output": 4.4,
-      "context_length": 1048576,
-      "top_provider": true
-    },
-    {
       "id": "deepseek/deepseek-v4.1-flash-1017:tee",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
       "price_1m_input": 0.3,
       "price_1m_output": 1.2,
+      "context_length": 1048576,
+      "top_provider": true
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro",
+      "name": "DeepSeek: DeepSeek V4 Pro 0423",
+      "price_1m_input": 0.32,
+      "price_1m_output": 1.53,
       "context_length": 1048576,
       "top_provider": true
     },
@@ -424,14 +456,6 @@
       "price_1m_input": 0.5,
       "price_1m_output": 2.15,
       "context_length": 163840,
-      "top_provider": true
-    },
-    {
-      "id": "deepseek/deepseek-v4-pro",
-      "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "price_1m_input": 0.89,
-      "price_1m_output": 1.51,
-      "context_length": 1048576,
       "top_provider": true
     },
     {
@@ -453,8 +477,8 @@
     {
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
-      "price_1m_input": 0.08,
-      "price_1m_output": 0.26,
+      "price_1m_input": 0.07,
+      "price_1m_output": 0.22,
       "context_length": 262144,
       "top_provider": true
     },
@@ -1051,14 +1075,6 @@
       "top_provider": true
     },
     {
-      "id": "openai/gpt-oss-120b",
-      "name": "OpenAI: gpt-oss-120b",
-      "price_1m_input": 0.03,
-      "price_1m_output": 0.19,
-      "context_length": 131072,
-      "top_provider": true
-    },
-    {
       "id": "openai/gpt-oss-120b:batch",
       "name": "OpenAI: gpt-oss-120b (batch)",
       "price_1m_input": 0.03,
@@ -1096,6 +1112,14 @@
       "price_1m_input": 0.08,
       "price_1m_output": 0.3,
       "context_length": 128000,
+      "top_provider": true
+    },
+    {
+      "id": "openai/gpt-oss-120b",
+      "name": "OpenAI: gpt-oss-120b",
+      "price_1m_input": 0.09,
+      "price_1m_output": 0.36,
+      "context_length": 131072,
       "top_provider": true
     },
     {
@@ -1779,6 +1803,14 @@
       "top_provider": true
     },
     {
+      "id": "openai/gpt-5.6-cyber",
+      "name": "OpenAI: GPT-5.6 Cyber",
+      "price_1m_input": 12.5,
+      "price_1m_output": 75,
+      "context_length": 400000,
+      "top_provider": true
+    },
+    {
       "id": "openai/gpt-5.5-pro:batch",
       "name": "OpenAI: GPT-5.5 Pro (batch)",
       "price_1m_input": 15,
@@ -1851,6 +1883,14 @@
       "top_provider": true
     },
     {
+      "id": "qwen/qwen4-35b-a3b",
+      "name": "Qwen: Qwen4 35B A3B",
+      "price_1m_input": 0.06,
+      "price_1m_output": 0.36,
+      "context_length": 1048576,
+      "top_provider": true
+    },
+    {
       "id": "qwen/qwen3.8-27b",
       "name": "Qwen: Qwen3.8 27B",
       "price_1m_input": 0.06,
@@ -1909,8 +1949,8 @@
     {
       "id": "qwen/qwen3.6-35b-a3b",
       "name": "Qwen: Qwen3.6 35B A3B",
-      "price_1m_input": 0.12,
-      "price_1m_output": 0.87,
+      "price_1m_input": 0.11,
+      "price_1m_output": 0.86,
       "context_length": 262144,
       "top_provider": true
     },
