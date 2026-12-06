@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T10:27:36.470Z",
+  "last_updated": "2026-12-06T10:09:13.613Z",
   "source": "OpenRouter API",
   "models": [
     {
@@ -347,18 +347,18 @@
       "top_provider": true
     },
     {
-      "id": "deepseek/deepseek-v4-flash-0731",
-      "name": "DeepSeek: DeepSeek V4 Flash 0731",
-      "price_1m_input": 0.05,
-      "price_1m_output": 0.27,
-      "context_length": 1048576,
-      "top_provider": true
-    },
-    {
       "id": "deepseek/deepseek-v4-flash-0731:batch",
       "name": "DeepSeek: DeepSeek V4 Flash 0731 (batch)",
       "price_1m_input": 0.05,
       "price_1m_output": 0.14,
+      "context_length": 1048576,
+      "top_provider": true
+    },
+    {
+      "id": "deepseek/deepseek-v4-flash-0731",
+      "name": "DeepSeek: DeepSeek V4 Flash 0731",
+      "price_1m_input": 0.06,
+      "price_1m_output": 0.18,
       "context_length": 1048576,
       "top_provider": true
     },
@@ -403,22 +403,6 @@
       "top_provider": true
     },
     {
-      "id": "deepseek/deepseek-v3.2",
-      "name": "DeepSeek: DeepSeek V3.2",
-      "price_1m_input": 0.26,
-      "price_1m_output": 0.8,
-      "context_length": 163840,
-      "top_provider": true
-    },
-    {
-      "id": "deepseek/deepseek-chat",
-      "name": "DeepSeek: DeepSeek V3",
-      "price_1m_input": 0.26,
-      "price_1m_output": 1.03,
-      "context_length": 163840,
-      "top_provider": true
-    },
-    {
       "id": "deepseek/deepseek-v3.2-exp",
       "name": "DeepSeek: DeepSeek V3.2 Exp",
       "price_1m_input": 0.27,
@@ -435,6 +419,14 @@
       "top_provider": true
     },
     {
+      "id": "deepseek/deepseek-v3.2",
+      "name": "DeepSeek: DeepSeek V3.2",
+      "price_1m_input": 0.28,
+      "price_1m_output": 0.42,
+      "context_length": 163840,
+      "top_provider": true
+    },
+    {
       "id": "deepseek/deepseek-v4.1-flash-1017:tee",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
       "price_1m_input": 0.3,
@@ -443,11 +435,11 @@
       "top_provider": true
     },
     {
-      "id": "deepseek/deepseek-v4-pro",
-      "name": "DeepSeek: DeepSeek V4 Pro 0423",
+      "id": "deepseek/deepseek-chat",
+      "name": "DeepSeek: DeepSeek V3",
       "price_1m_input": 0.32,
-      "price_1m_output": 1.53,
-      "context_length": 1048576,
+      "price_1m_output": 0.89,
+      "context_length": 163840,
       "top_provider": true
     },
     {
@@ -456,6 +448,14 @@
       "price_1m_input": 0.5,
       "price_1m_output": 2.15,
       "context_length": 163840,
+      "top_provider": true
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro",
+      "name": "DeepSeek: DeepSeek V4 Pro 0423",
+      "price_1m_input": 0.89,
+      "price_1m_output": 1.51,
+      "context_length": 1048576,
       "top_provider": true
     },
     {
@@ -955,14 +955,6 @@
       "top_provider": true
     },
     {
-      "id": "mistralai/mistral-saba",
-      "name": "Mistral: Saba",
-      "price_1m_input": 0.2,
-      "price_1m_output": 0.6,
-      "context_length": 32768,
-      "top_provider": true
-    },
-    {
       "id": "mistralai/mistral-large-2512:batch",
       "name": "Mistral: Mistral Large 3 2512 (batch)",
       "price_1m_input": 0.25,
@@ -984,14 +976,6 @@
       "price_1m_input": 0.35,
       "price_1m_output": 0.55,
       "context_length": 128000,
-      "top_provider": true
-    },
-    {
-      "id": "mistralai/devstral-2512",
-      "name": "Mistral: Devstral 2 2512",
-      "price_1m_input": 0.4,
-      "price_1m_output": 2,
-      "context_length": 262144,
       "top_provider": true
     },
     {
@@ -1035,30 +1019,6 @@
       "top_provider": true
     },
     {
-      "id": "mistralai/mistral-large-2407",
-      "name": "Mistral Large 2407",
-      "price_1m_input": 2,
-      "price_1m_output": 6,
-      "context_length": 131072,
-      "top_provider": true
-    },
-    {
-      "id": "mistralai/mixtral-8x22b-instruct",
-      "name": "Mistral: Mixtral 8x22B Instruct",
-      "price_1m_input": 2,
-      "price_1m_output": 6,
-      "context_length": 65536,
-      "top_provider": true
-    },
-    {
-      "id": "mistralai/mistral-large",
-      "name": "Mistral Large",
-      "price_1m_input": 2,
-      "price_1m_output": 6,
-      "context_length": 128000,
-      "top_provider": true
-    },
-    {
       "id": "openai/gpt-oss-20b:batch",
       "name": "OpenAI: gpt-oss-20b (batch)",
       "price_1m_input": 0.02,
@@ -1079,6 +1039,14 @@
       "name": "OpenAI: gpt-oss-120b (batch)",
       "price_1m_input": 0.03,
       "price_1m_output": 0.14,
+      "context_length": 131072,
+      "top_provider": true
+    },
+    {
+      "id": "openai/gpt-oss-20b",
+      "name": "OpenAI: gpt-oss-20b",
+      "price_1m_input": 0.03,
+      "price_1m_output": 0.13,
       "context_length": 131072,
       "top_provider": true
     },
@@ -1197,14 +1165,6 @@
     {
       "id": "openai/gpt-oss-safeguard-20b",
       "name": "OpenAI: gpt-oss-safeguard-20b",
-      "price_1m_input": 0.17,
-      "price_1m_output": 0.36,
-      "context_length": 131072,
-      "top_provider": true
-    },
-    {
-      "id": "openai/gpt-oss-20b",
-      "name": "OpenAI: gpt-oss-20b",
       "price_1m_input": 0.17,
       "price_1m_output": 0.36,
       "context_length": 131072,
@@ -1424,14 +1384,6 @@
       "price_1m_input": 1,
       "price_1m_output": 4,
       "context_length": 1047576,
-      "top_provider": true
-    },
-    {
-      "id": "openai/gpt-3.5-turbo-0613",
-      "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-      "price_1m_input": 1,
-      "price_1m_output": 2,
-      "context_length": 4095,
       "top_provider": true
     },
     {
@@ -1659,14 +1611,6 @@
       "top_provider": true
     },
     {
-      "id": "openai/gpt-3.5-turbo-16k",
-      "name": "OpenAI: GPT-3.5 Turbo 16k",
-      "price_1m_input": 3,
-      "price_1m_output": 4,
-      "context_length": 16385,
-      "top_provider": true
-    },
-    {
       "id": "openai/gpt-6.2-astra-pro:batch",
       "name": "OpenAI: GPT-6.2 Astra Pro (batch)",
       "price_1m_input": 4,
@@ -1867,14 +1811,6 @@
       "top_provider": true
     },
     {
-      "id": "openai/gpt-4",
-      "name": "OpenAI: GPT-4",
-      "price_1m_input": 30,
-      "price_1m_output": 60,
-      "context_length": 8191,
-      "top_provider": true
-    },
-    {
       "id": "qwen/qwen3.7-flash",
       "name": "Qwen: Qwen3.7 Flash",
       "price_1m_input": 0.03,
@@ -1950,7 +1886,7 @@
       "id": "qwen/qwen3.6-35b-a3b",
       "name": "Qwen: Qwen3.6 35B A3B",
       "price_1m_input": 0.11,
-      "price_1m_output": 0.86,
+      "price_1m_output": 0.85,
       "context_length": 262144,
       "top_provider": true
     },
