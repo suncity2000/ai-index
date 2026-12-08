@@ -1,29 +1,47 @@
 {
-  "last_updated": "2026-12-07T22:28:31.633Z",
+  "last_updated": "2026-12-08T21:07:54.246Z",
   "news": [
     {
       "title": "충남도 인공지능·데이터 행정 책임관, 정부 ‘인공지능(AI) 챔피언’ 인증",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uWFlZWFcyU0VQQU55TE5aUjRXYldjVlFldTJJcUtNdzB3ZkhwbmlkV3hzYWplUHlNMmF4VE1sdnZ3SnVQdjJJRzduOG10Z0hBRXNlakJ6QjJLTVhrMTBPVm5LbkVyUGY4eHM0?oc=5",
-      "source": "충청메시지",
-      "date": "Mon, 07 Dec 2026 21:39:07 GMT"
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zR3ZSRG8tZ2ZBYVFkeXpZS2pFTEljbm1WdXdMX1o1eV9IMDVjTjdtbnlnNGw4Q09kVjJpNjB0TFJHUFlUZGQyV3AzeFg1NGxYTE9IZkJtODFqV3B1TEJIOFBDSHQ1U0prSHc?oc=5",
+      "source": "천지일보",
+      "date": "Tue, 08 Dec 2026 08:52:47 GMT"
+    },
+    {
+      "title": "현장 맞춤 교수법부터 인공지능(AI) 실시간 통‧번역까지, 이주배경학생 밀착 지원 강화",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IMkhyWU5NWVBoT0tVVWl1ZXRJZ0ZrRm03b3Z2cmMxZ2xHQzl1bC1tUTcyQk5aaDVOZlZyY3pEZXhJNmR1WGwtakZPQlVwUmtSM1A4NV9Gd01NdTNOVVJ1dEVCbDVZdw?oc=5",
+      "source": "데일리대구경북뉴스",
+      "date": "Tue, 08 Dec 2026 07:43:36 GMT"
+    },
+    {
+      "title": "김포시, 인공지능(AI)·데이터로 행정 패러다임 바꾼다…시민체감형 혁신 플랫폼 완성",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1aRUl4NU5IOGlOYmdDZWFkTVZEeTJscHBfemdXcnE4bmxXZ05kdks5aGZfek03UG1HNG9sa0lVM1VISlhUNFJCY05n?oc=5",
+      "source": "경기평화신문",
+      "date": "Tue, 08 Dec 2026 03:38:00 GMT"
+    },
+    {
+      "title": "조원갑 도 기획조정실장 '인공지능(AI) 챔피언' 인증",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hRnA3dXJGNW9CeWFTenJWUkI5Vnc5R1FiV2tweDRNb1R2RlVjZmE2UmozWWpDLW1MZkpzNHNZWDk4NXhZZ28zLUVmVS0yX3o1T191bGozc2NBSV9WU1hSNEhMM0x4YlBiUEZGZWV0NlZBMlXSAXNBVV95cUxPYUZwN3VyRjVvQnlhU3pyVlJCOVZ3OUdRYldrcHg0TW9UdkZVY2ZhNlJqM1lqQy1tTGZKczRzWVg5ODV4WWdvMy1FZlUtMl96NU9fdWxqM3NjQUlfVlNYUjRITDNMeGJQYlBGRmVldDZWQTJV?oc=5",
+      "source": "대전일보",
+      "date": "Tue, 08 Dec 2026 02:09:05 GMT"
+    },
+    {
+      "title": "“AI가 우리를 멈추기 전에…” 거리로 터져 나온 불안과 ‘인류멸망’ 경고 [이런뉴스]",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlTF9yT1VDZ3lORmJJemVDQk5kUFVEbG5NUmlGY3lnZzdiTjFJakR0cnJKNjVVaklrLTBSVUhEUDRYNkM4T2tPZEtpWFNKZmdqQmFEenZYTlRuMVk?oc=5",
+      "source": "KBS 뉴스",
+      "date": "Mon, 07 Dec 2026 09:39:00 GMT"
+    },
+    {
+      "title": "[대한민국 AI 혁신 리더] 제3회 대한민국 인공지능 혁신대상 시상식 성료…AI·피지컬 AI 혁신 주역 47곳 수상",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9wUWZBMVZSOExQV1c2Ry1TWGxHeUlkb29UWGZ2bTBGY01QTldrTEE5eXE3WVpoSFRLYnpWUjdTMF84bjRQaWdreEFvakppdw?oc=5",
+      "source": "전자신문",
+      "date": "Mon, 07 Dec 2026 09:00:00 GMT"
     },
     {
       "title": "대학생, 내년부터 구독료 부담 없이 인공지능(AI) 활용한다",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LbUdBNmtZRDZUa3dxOF9za0Z3dmZTSXBoNXI2QTlJdjhMQmVIN2NDTHJVNWRvcklURHB3T2NxVDlUN0doT2d0UnhjYmJwX0xmc2J2Z2l0clp3YlIwMWh5Q3REbw?oc=5",
       "source": "대한민국교육신문",
       "date": "Mon, 07 Dec 2026 08:37:23 GMT"
-    },
-    {
-      "title": "경남교육청, 학생의 사고를 지키는 인공지능(AI) 교육 리더십 강화",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Sd1BDNXFRY2Y5NFhQYlVvRHIzT25aREhzZm14WGwtWGJ3N0JweWJHQ3lmQzJfRkVJV1BPNnkxanRIRzRKZ0FYSUZMaHVZLU9fa1JzbjVIWngzNmt5R0N6cnRxdzQ3MTUwd21v?oc=5",
-      "source": "경남일보",
-      "date": "Mon, 07 Dec 2026 07:12:03 GMT"
-    },
-    {
-      "title": "인천대, 인공지능대학 출범식 개최…내년 AI 중심 학제 개편",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0ZUVXV3QwY002bzQxS0lnajFqV2pFeTJicDFUU3Qtc2VWZVBQd0NFWE1wcGJ6YTN4M2E0WENDMWVHZEh3dE8yU29TTXRXSU03emRPZkFfc05fWk3SAWBBVV95cUxQSnU3MkJoWEtaejl0TnlrOXR6dFBRM0JzVngyODVnb1JnUlpYOVQzaFpnek9JQWN2NUFsQWFtcW9WNFRqekNJSGVRNFpQcjBQdlpPc1VndVZnNGd4U3RmekQ?oc=5",
-      "source": "연합뉴스",
-      "date": "Mon, 07 Dec 2026 06:12:07 GMT"
     },
     {
       "title": "‘경기SW미래채움’ 성과교류회 개최. 생성형 AI 활용 교육으로 강사 역량 강화",
@@ -44,34 +62,16 @@
       "date": "Mon, 07 Dec 2026 02:49:00 GMT"
     },
     {
+      "title": "오픈AI, 성수동에 챗GPT 팝업 ‘닷생본부’ 연다...‘AI 에이전트 쇼핑’ 체험 극대화",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBuUGtLd1RyY1k3VmZGeDZzUmI0T0M3a1hEQ0R6dF9xVEI3S0JhelJrM21KRVpmaDd0aFNMWjNIMnlRUkp6bms4clI1NTBJZw?oc=5",
+      "source": "매일경제",
+      "date": "Mon, 07 Dec 2026 01:07:00 GMT"
+    },
+    {
       "title": "오픈AI, 성수동에 국내 첫 챗GPT 팝업스토어 연다",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83QVA1QWVkc2lZWlc0R2V0aDZBaXRibTJTTUNMakpxWmZGcjZVdmt2eGZHWFk2TENXNzVKNlpteGdHOWJpNVU3QXUzY2l2cHJadFQtZVhfakFVeUnSAWBBVV95cUxOdC1vUGd0cDRYejg0Z1RvT2dHSS1KWnVyRDhJd0loUE84WjRtdHhWOGFTcnEyZTlDRWxCb2JMUWZBeU1FVFZqenMxR1JWaWFTUG5QUG9uMFJ5X29hek9IdmM?oc=5",
       "source": "연합뉴스",
       "date": "Mon, 07 Dec 2026 00:09:46 GMT"
-    },
-    {
-      "title": "파주시 교하동, 인공지능(AI)과 함께 성장한 1년",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9xdmZfR0J0NkEwYUZTTnliZTl3U1Bvb2dsRGo2bHhnNnk4OGVFbTdOaGcwVnNJUEpaaWlRUS1aUkRvbkQ2aW9fWEdn?oc=5",
-      "source": "경기평화신문",
-      "date": "Sun, 06 Dec 2026 23:31:00 GMT"
-    },
-    {
-      "title": "심평원, 보건의료 인공지능(AI) 혁신 사례 공유",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16NU1ndEl0MTlMU04yNG9vTS1pQXczUEZ5Q2hDbmhpZ2l1bnFQWHZHMEp5dDh2MFVrUGxqVVkyZEs3ZGo0eXJsZ2RTTnZIdzV6dzc3dnBDcXBzZFdEVkx6UnBDcHRMU01D?oc=5",
-      "source": "데일리메디",
-      "date": "Sun, 06 Dec 2026 08:21:00 GMT"
-    },
-    {
-      "title": "내년부터 대학생들에게 '생성형 AI' 구독료 지원",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YbmVkSTJxdEtyRTluZGpQaGhiZk9CUU03aHA5RmthQ3RVaVNubDRTS1BCcXJXVmZvTFVNdkRCWTRhbWF3dmQ3NUFISVdGMkZVSm13andPWlhkWWQ4c3ZhSXV0UzRmcklwVDNDdGNWV3VYYUlGSXZv0gF3QVVfeXFMT2J5VzJlLXdIc0FROF9EOHVJRnp4NG5Ecnp4SE9JUnB3b0Q0aHZwZndSX2dqcU1QMWhzTzRHQkRGT3NwUEp2a05feDBRem0zTnE0NUZFSU1OU1ZMOWZoSTFuR1VjT0Z0cEVjZU50ekJiWDhuM2R6aTg?oc=5",
-      "source": "MBC 뉴스",
-      "date": "Sun, 06 Dec 2026 06:47:12 GMT"
-    },
-    {
-      "title": "대학생, 내년 3월부터 구독료 부담 없이 생성형 AI 쓴다…교육부, 공동구독 사업에 200억원 투입",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OTjNxTTlrR3pKN3VpT09KSUxwX2diamR6MlNVV1RjaC1GV3U3bE82ZlRCMWJVY1g1UmdLRG8tTEp3c1VGNmhHZWFsWVg4ZHRhZFpGN0ZkQUM1WUtSSHZGYlFLODlXREE?oc=5",
-      "source": "인공지능신문",
-      "date": "Sun, 06 Dec 2026 02:49:55 GMT"
     }
   ]
 }
