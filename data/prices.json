@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T17:55:16.240Z",
+  "last_updated": "2026-12-12T16:45:18.639Z",
   "source": "OpenRouter API",
   "models": [
     {
@@ -323,22 +323,6 @@
       "top_provider": true
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash-1017",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-      "price_1m_input": 0.05,
-      "price_1m_output": 0.25,
-      "context_length": 1048576,
-      "top_provider": true
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash",
-      "name": "DeepSeek: DeepSeek V4.1 Flash",
-      "price_1m_input": 0.05,
-      "price_1m_output": 0.48,
-      "context_length": 1048576,
-      "top_provider": true
-    },
-    {
       "id": "deepseek/deepseek-v4.1-flash:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash (batch)",
       "price_1m_input": 0.05,
@@ -367,6 +351,22 @@
       "name": "DeepSeek: DeepSeek V4 Flash 0423",
       "price_1m_input": 0.09,
       "price_1m_output": 0.18,
+      "context_length": 1048576,
+      "top_provider": true
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "name": "DeepSeek: DeepSeek V4.1 Flash",
+      "price_1m_input": 0.14,
+      "price_1m_output": 0.42,
+      "context_length": 1048576,
+      "top_provider": true
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+      "price_1m_input": 0.15,
+      "price_1m_output": 0.6,
       "context_length": 1048576,
       "top_provider": true
     },
@@ -453,8 +453,8 @@
     {
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "price_1m_input": 0.62,
-      "price_1m_output": 1.5,
+      "price_1m_input": 0.89,
+      "price_1m_output": 1.51,
       "context_length": 1048576,
       "top_provider": true
     },
@@ -483,19 +483,19 @@
       "top_provider": true
     },
     {
+      "id": "google/gemma-4-26b-a4b-it",
+      "name": "Google: Gemma 4 26B A4B ",
+      "price_1m_input": 0.07,
+      "price_1m_output": 0.2,
+      "context_length": 262144,
+      "top_provider": true
+    },
+    {
       "id": "google/gemma-3-27b-it",
       "name": "Google: Gemma 3 27B",
       "price_1m_input": 0.08,
       "price_1m_output": 0.16,
       "context_length": 131072,
-      "top_provider": true
-    },
-    {
-      "id": "google/gemma-4-26b-a4b-it",
-      "name": "Google: Gemma 4 26B A4B ",
-      "price_1m_input": 0.09,
-      "price_1m_output": 0.27,
-      "context_length": 262144,
       "top_provider": true
     },
     {
@@ -1611,6 +1611,14 @@
       "top_provider": true
     },
     {
+      "id": "openai/gpt-6.3-astra:batch",
+      "name": "OpenAI: GPT-6.3 Astra (batch)",
+      "price_1m_input": 4,
+      "price_1m_output": 20,
+      "context_length": 1050000,
+      "top_provider": true
+    },
+    {
       "id": "openai/gpt-6.2-astra-pro:batch",
       "name": "OpenAI: GPT-6.2 Astra Pro (batch)",
       "price_1m_input": 4,
@@ -1679,6 +1687,14 @@
       "name": "OpenAI: GPT-5.6 Sol",
       "price_1m_input": 5.5,
       "price_1m_output": 33,
+      "context_length": 1050000,
+      "top_provider": true
+    },
+    {
+      "id": "openai/gpt-6.3-astra",
+      "name": "OpenAI: GPT-6.3 Astra",
+      "price_1m_input": 8,
+      "price_1m_output": 40,
       "context_length": 1050000,
       "top_provider": true
     },
@@ -1827,19 +1843,19 @@
       "top_provider": true
     },
     {
+      "id": "qwen/qwen3.5-9b",
+      "name": "Qwen: Qwen3.5-9B",
+      "price_1m_input": 0.08,
+      "price_1m_output": 0.12,
+      "context_length": 262144,
+      "top_provider": true
+    },
+    {
       "id": "qwen/qwen3-32b",
       "name": "Qwen: Qwen3 32B",
       "price_1m_input": 0.08,
       "price_1m_output": 0.28,
       "context_length": 131072,
-      "top_provider": true
-    },
-    {
-      "id": "qwen/qwen3.5-9b",
-      "name": "Qwen: Qwen3.5-9B",
-      "price_1m_input": 0.09,
-      "price_1m_output": 0.13,
-      "context_length": 262144,
       "top_provider": true
     },
     {
@@ -1864,14 +1880,6 @@
       "price_1m_input": 0.1,
       "price_1m_output": 0.3,
       "context_length": 262144,
-      "top_provider": true
-    },
-    {
-      "id": "qwen/qwen3.8-flash",
-      "name": "Qwen: Qwen3.8 Flash",
-      "price_1m_input": 0.11,
-      "price_1m_output": 0.38,
-      "context_length": 1000000,
       "top_provider": true
     },
     {
@@ -1917,6 +1925,14 @@
     {
       "id": "qwen/qwen3.8-omni-flash",
       "name": "Qwen: Qwen3.8 Omni Flash",
+      "price_1m_input": 0.15,
+      "price_1m_output": 0.47,
+      "context_length": 1000000,
+      "top_provider": true
+    },
+    {
+      "id": "qwen/qwen3.8-flash",
+      "name": "Qwen: Qwen3.8 Flash",
       "price_1m_input": 0.15,
       "price_1m_output": 0.47,
       "context_length": 1000000,
