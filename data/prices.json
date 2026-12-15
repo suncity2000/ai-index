@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T17:08:08.511Z",
+  "last_updated": "2026-12-15T21:28:10.643Z",
   "source": "OpenRouter API",
   "models": [
     {
@@ -317,8 +317,8 @@
     {
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-      "price_1m_input": 0.03,
-      "price_1m_output": 0.26,
+      "price_1m_input": 0.04,
+      "price_1m_output": 0.5,
       "context_length": 1048576,
       "top_provider": true
     },
@@ -327,6 +327,14 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (batch)",
       "price_1m_input": 0.04,
       "price_1m_output": 0.15,
+      "context_length": 1048576,
+      "top_provider": true
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "price_1m_input": 0.05,
+      "price_1m_output": 0.2,
       "context_length": 1048576,
       "top_provider": true
     },
@@ -461,8 +469,8 @@
     {
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "price_1m_input": 0.76,
-      "price_1m_output": 1.5,
+      "price_1m_input": 0.69,
+      "price_1m_output": 1.54,
       "context_length": 1048576,
       "top_provider": true
     },
@@ -491,19 +499,19 @@
       "top_provider": true
     },
     {
+      "id": "google/gemma-4-26b-a4b-it",
+      "name": "Google: Gemma 4 26B A4B ",
+      "price_1m_input": 0.08,
+      "price_1m_output": 0.23,
+      "context_length": 262144,
+      "top_provider": true
+    },
+    {
       "id": "google/gemma-3-27b-it",
       "name": "Google: Gemma 3 27B",
       "price_1m_input": 0.08,
       "price_1m_output": 0.16,
       "context_length": 131072,
-      "top_provider": true
-    },
-    {
-      "id": "google/gemma-4-26b-a4b-it",
-      "name": "Google: Gemma 4 26B A4B ",
-      "price_1m_input": 0.09,
-      "price_1m_output": 0.27,
-      "context_length": 262144,
       "top_provider": true
     },
     {
@@ -1893,8 +1901,8 @@
     {
       "id": "qwen/qwen3.6-35b-a3b",
       "name": "Qwen: Qwen3.6 35B A3B",
-      "price_1m_input": 0.12,
-      "price_1m_output": 0.9,
+      "price_1m_input": 0.11,
+      "price_1m_output": 0.84,
       "context_length": 262144,
       "top_provider": true
     },
@@ -1927,6 +1935,14 @@
       "name": "Qwen: Qwen3.5-35B-A3B",
       "price_1m_input": 0.14,
       "price_1m_output": 1,
+      "context_length": 262144,
+      "top_provider": true
+    },
+    {
+      "id": "qwen/qwen3.8-flash-next",
+      "name": "Qwen: Qwen3.8 Flash Next",
+      "price_1m_input": 0.15,
+      "price_1m_output": 0.5,
       "context_length": 262144,
       "top_provider": true
     },
