@@ -1,6 +1,42 @@
 {
-  "last_updated": "2026-12-15T06:05:57.269Z",
+  "last_updated": "2026-12-16T04:05:35.335Z",
   "news": [
+    {
+      "title": "가스기술공사,‘인공지능(AI) 윤리 준수기관 확인마크’ 획득",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44UWRMRlJUekhWSWNXekpzQk8zR0xVbXRwY3YxOHh3aUJ2dVk3M04yTWVtcnBteWU4MDV5ckxrU1Rzb3doei1KQ2ZZYjgtU3NvOTFJMXBmdElLRHNLLTAxRnRIN2c?oc=5",
+      "source": "기후에너지경제",
+      "date": "Tue, 15 Dec 2026 14:57:08 GMT"
+    },
+    {
+      "title": "부평구, 직원 대상 인공지능(AI) 활용 역량 강화 교육 실시",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4cVAzajBZMDBiTF9JbGZPeFQ3cXJsekhVcFRjUWY1a2JSRHI0NmZVWEhQZlBncWJVUlgyWjRYVXVWU0loV0JMcFY2R3QxWDkyUTBkMzJpdDdTZ1FfMk13WHpTTVc3dG9PY2x3?oc=5",
+      "source": "일간투데이",
+      "date": "Tue, 15 Dec 2026 11:44:15 GMT"
+    },
+    {
+      "title": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uSzlmSng0enpra01hNFlYT0d1LWlJYlpTbVlrZjhzSzQwd0xxWXJwRV9ZdXRZbTVxczc4WE9LMDNYd0hlODk4NEphSEk4cER2UjZlbTIzbG84b2FxWFRHWWdiM283SGg0RlE?oc=5",
+      "source": "AI타임스",
+      "date": "Tue, 15 Dec 2026 09:56:17 GMT"
+    },
+    {
+      "title": "포스코DX, HL D&I한라에 생성형 AI 공급…건설 현장 AX 추진",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CSXlncUlweGc1YjJZQzFCdG01bGk5NFZDUnpiUGRReW8tYm5vb0ZnNmgxZGExSjNqaER4WVdUMmhMamRMRUdmbDNyUldtbjNOMENOTkJneHdQdmJNZFhIUll6dEs?oc=5",
+      "source": "매일일보",
+      "date": "Tue, 15 Dec 2026 07:37:08 GMT"
+    },
+    {
+      "title": "안산시, 인공지능(AI) 활용 화물차 불법 밤샘 주차 단속",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Fa0lzRXY4dGhYZ2JJYXRHRV9TeDJPeDhocF9FckdqVlozSm9oY2c4cnNZNGhkanJ2UnpNWkNTZldkZTJZaDdnSVV6LVE3WEtVV0NleklSeE5rVHZxQlgzUGlxeFJXTzQxd1F5WVJFeG9ZWTNSNG9V0gF0QVVfeXFMTVdzYk5lX01aRnp5UW5JZk5OeVBER1VuaVIzWUNIMm1zZ2ZhS1hvMWpYRG1ERjh6TnlOLUtaa1c1alZMUWczLTI1OUxucVZ5VTN1VWJoRmJiU0lUMk1tbW1oU0s4Wi1ZNHB6TXZMYVZvM2lIV3A?oc=5",
+      "source": "OhmyNews",
+      "date": "Tue, 15 Dec 2026 07:10:00 GMT"
+    },
+    {
+      "title": "인천공항공사, 구글과 '인공지능(AI) 공동마케팅 협약' 체결",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11ZWZacm83WUJKZGJldUM3LW10X0VVakFRNDFxRk1mOHREYjJqOVcyNFpERktsdUxQcXRSQjJqaVNVV2ZjVWlRS3JxSU1nSHoxWUw1b3dhRl9sV2s?oc=5",
+      "source": "연합뉴스",
+      "date": "Tue, 15 Dec 2026 07:02:07 GMT"
+    },
     {
       "title": "\"인공지능은 우리 아이들에게 안전한가?\"…유엔 독립 AI 과학패널, 아동 권리 위협하는 10대 위험 공개",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HTXlYVi03c0szcXNMLXlDX0VDQllvN3pwbFIyTVY2WGl6Uy1vWk5MeUN6V3FZMS1Vc1AxbmZmZFd1OHpSUDkxWUtvaW1jNTBqMU1SeVY5dUFpSVN6aEFKcU5mN2lWQkk?oc=5",
@@ -36,42 +72,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Rcm5PN3l1dUwxSHp3dXFvVVVrRk8xazdOVnpDd2EzMFJreHNJaWVkNVJiVEdzX0lhdXBkUHVaN2lrQTJHaFVJV2RseGVhN2VJczBTRi1nRFMwWWlFUWJMd1c1VjU?oc=5",
       "source": "디지털데일리",
       "date": "Mon, 14 Dec 2026 21:16:51 GMT"
-    },
-    {
-      "title": "[기고] 인공지능(AI) 시대, 새로운 친절을 찾아서",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4djY3ZWdXdWhublo1Ul9qNTlvUmxxcGQ1X0stdG5GMy1TeGZ2Y1R0U0oxWl84OXVsb0lSLXpYc04xOGJMaGFsTVg2MXVhWU9oZEpUblpETnA5RnVDS05vcFUwQnZIU1Jo?oc=5",
-      "source": "DWBNEWS",
-      "date": "Mon, 14 Dec 2026 08:43:52 GMT"
-    },
-    {
-      "title": "콘텐츠산업 파고든 생성형 AI…인간과 인공지능 협업 시대 본격화",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pV2NTMVV2RTN2WVRlT1RCbGd3TnNmbXVzZEZjYnlCV2wyeUVtbDhkU0NXM05Hck5KMjVVQlFXV1pSR2x6TlpfQm9Hb203UkpRN3VQUmZOSGZwM05ZQUk4VWxrVUNsWVFyT3V5ZUJoVQ?oc=5",
-      "source": "전남일보|진일보",
-      "date": "Mon, 14 Dec 2026 08:06:31 GMT"
-    },
-    {
-      "title": "[기고] 인공지능(AI)이 서류를 살피면, 행정은 사람을 본다",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fX3B3OXcwN2lKWWZiMG81Q0x2U29Cc21oaHpqZHh6OUlrNmp0QjJGQW15eDJQbGZrY0htbFZtRXZvdTV1TnBQVWtsNGFCbF9zOXo4ZTZ1cTJ3ZGk3UFp0Z25RVzh4YmMwcjR2Wg?oc=5",
-      "source": "전업농신문",
-      "date": "Mon, 14 Dec 2026 07:55:30 GMT"
-    },
-    {
-      "title": "ETRI 인공지능안전연, AI 최고 학회서 논문 3편 발표...세계적 성과 인정받아",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tY1J2NzZJX1FBV0lGVVc1cWUtRDdIWmNTTXpJV2VkVW4yX21Ga2dxSE01cElwQW1NSDFHSWtwV0dKWGh1NWZHUEtMa3hGZw?oc=5",
-      "source": "전자신문",
-      "date": "Mon, 14 Dec 2026 01:45:12 GMT"
-    },
-    {
-      "title": "딥브레인AI, 생성형 AI 안전 엔진 ‘AI 가드’ API 공개…기업 도입 장벽 낮춘다",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zcVZnNTd5UkpUM3cxOExrTFduOVdrdzhMNVNHeEpqN1plRGZBaFJOTk8zSFczTk1vXzgxd3pkUEVJTEFwV1V6S3BoM3Y2Vm9hdWpKZ0dKTUtkekk4enk5X0hpakxqRHM?oc=5",
-      "source": "인공지능신문",
-      "date": "Mon, 14 Dec 2026 00:40:26 GMT"
-    },
-    {
-      "title": "특징주, 클로봇-지능형로봇/인공지능(AI) 테마 상승세에 6.36% ↑",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRSTgzS3dVUFBDQU4taG5fUjlRSXNyeTVReHJ6MldhX3BaWUpFQmNFc1NSTHJDblVNSVJ3ZWxPXzU0clRGU2hvcVlTRlFhdnNJSlE?oc=5",
-      "source": "매일경제 마켓",
-      "date": "Mon, 14 Dec 2026 00:16:56 GMT"
     }
   ]
 }
