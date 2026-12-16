@@ -1,6 +1,48 @@
 {
-  "last_updated": "2026-12-16T04:05:35.335Z",
+  "last_updated": "2026-12-16T19:16:12.726Z",
   "news": [
+    {
+      "title": "대학생 구독료 부담 없이 생성형 AI 이용··· ‘대학생 AI 공동구독 지원사업’ 추진 : 네이버 블로그",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdkxubW16cWluaDFoVTgtWUsyc0FKNW9aX2I0dkJJS19aTEZfemtVUk1JWUFnelVaeE4tZXJQNUtuamtEREZ6U2NfZTJZS1o1M1RCcERkUFQ4TmoyelFmX3lwSkZKMy0yZlM1T3ZLMlhOV2p1UWs0Y0VEUlk0d0RJSjVxTVJyckRtdF9sRVl3?oc=5",
+      "source": "Blog Naver",
+      "date": "Wed, 16 Dec 2026 15:54:01 GMT"
+    },
+    {
+      "title": "ChatGPT와 함께 세계 기록을 경신하다",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1Yi11QlEzRzRZNTR6ZE40M1RQcjVXLU1nX1RoU1FoT2lncnhHakRXa2tubldmbUxVOVFCT2FURzVRclljc2gzVTVaVENMaG1Wc2x3Y21uTnAyV3pYNWV0dzJkV2ZCeDFQZGN5TDR3?oc=5",
+      "source": "OpenAI",
+      "date": "Wed, 16 Dec 2026 09:06:31 GMT"
+    },
+    {
+      "title": "김천시, 대표 누리집 인공지능(AI) 챗봇 운영 개시",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UdzJVaXEtdEZjQTZCVDVpNHV5ZGUtRzBsT29oYUNfdWJtRnhFT1BKV1N5WDFVbFJkUDhvZEtLZGd4UlgxYWstOUlzTXNLOWNWWGFma2dyNGdLcE1FelhuWVlMTGlFQQ?oc=5",
+      "source": "데일리대구경북뉴스",
+      "date": "Wed, 16 Dec 2026 06:01:43 GMT"
+    },
+    {
+      "title": "경찰청, 「인공지능(AI) 윤리준칙」 제정 책임있는 인공지능 활용 문화 조성",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16UUcxa2JkZ2pfbDBlU3QzT2hjeXVWTTVDdXhhR3g0cWl4MVVXZGVQbzlVa05TVEJKeVpfWWZISy04UlJraTRqX1E3NU1rNjRqUTFQeGd6bF9fc2RG?oc=5",
+      "source": "한국방송뉴스",
+      "date": "Wed, 16 Dec 2026 04:51:05 GMT"
+    },
+    {
+      "title": "생성형 AI 활용해 변호사 없이 대형 보험사 상대 소송서 승소",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4Tm9MTl8xQ1hya0Y1MDZHTWh2YjFGYWtZb1VzUV95NGNRNFJSRDNCWTVsUmF0RFVrVHdXMDJ3TnlOZHR0elJGR3ZURjVaSVM5d3BRSVpnLWNTYnM?oc=5",
+      "source": "KBS 뉴스",
+      "date": "Wed, 16 Dec 2026 01:23:00 GMT"
+    },
+    {
+      "title": "오픈AI의 ‘Skydive’란 무엇이며, 이를 통해 ChatGPT가 사용자의 컴퓨터를 어떻게 구동하나",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81U2R4MVQ3aGtzLS1QRVVLT1FwXy1uR3VQUnhUaE1HcDRRcmRieWRZTEZhT0RlRXVBTl96aGFxeHd0TjhzSXhlWEVoeGVHbl9pN05fUm5FazlYY0JRV01DcHFrTmt1QWNvWl9CQmtEa1FuOUtCLVE0?oc=5",
+      "source": "TradingView",
+      "date": "Tue, 15 Dec 2026 22:45:13 GMT"
+    },
+    {
+      "title": "이 대통령, ‘모두의 AI’ 비판에 “인공지능도 배워가는 과정”",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BZ1BWc2xsY0RkakQtLWs5TmJldEt5Y3dNM0tyRVBpQVBRYjNkZlhGTVVHLXF2d3d4UTlfY0hvZlFqbHZiWVNvc2dEOVRIeGFXZTRsbFlLQzhnNHR1clNRWVRZaFAta0dOR1JZ?oc=5",
+      "source": "한겨레",
+      "date": "Tue, 15 Dec 2026 22:29:00 GMT"
+    },
     {
       "title": "가스기술공사,‘인공지능(AI) 윤리 준수기관 확인마크’ 획득",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44UWRMRlJUekhWSWNXekpzQk8zR0xVbXRwY3YxOHh3aUJ2dVk3M04yTWVtcnBteWU4MDV5ckxrU1Rzb3doei1KQ2ZZYjgtU3NvOTFJMXBmdElLRHNLLTAxRnRIN2c?oc=5",
@@ -20,58 +62,16 @@
       "date": "Tue, 15 Dec 2026 09:56:17 GMT"
     },
     {
-      "title": "포스코DX, HL D&I한라에 생성형 AI 공급…건설 현장 AX 추진",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CSXlncUlweGc1YjJZQzFCdG01bGk5NFZDUnpiUGRReW8tYm5vb0ZnNmgxZGExSjNqaER4WVdUMmhMamRMRUdmbDNyUldtbjNOMENOTkJneHdQdmJNZFhIUll6dEs?oc=5",
-      "source": "매일일보",
-      "date": "Tue, 15 Dec 2026 07:37:08 GMT"
-    },
-    {
-      "title": "안산시, 인공지능(AI) 활용 화물차 불법 밤샘 주차 단속",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Fa0lzRXY4dGhYZ2JJYXRHRV9TeDJPeDhocF9FckdqVlozSm9oY2c4cnNZNGhkanJ2UnpNWkNTZldkZTJZaDdnSVV6LVE3WEtVV0NleklSeE5rVHZxQlgzUGlxeFJXTzQxd1F5WVJFeG9ZWTNSNG9V0gF0QVVfeXFMTVdzYk5lX01aRnp5UW5JZk5OeVBER1VuaVIzWUNIMm1zZ2ZhS1hvMWpYRG1ERjh6TnlOLUtaa1c1alZMUWczLTI1OUxucVZ5VTN1VWJoRmJiU0lUMk1tbW1oU0s4Wi1ZNHB6TXZMYVZvM2lIV3A?oc=5",
-      "source": "OhmyNews",
-      "date": "Tue, 15 Dec 2026 07:10:00 GMT"
+      "title": "파주시, 자체 인공지능 행정 플랫폼 ‘파주 에이아이(PAJU AI)’ 구축 완료 > 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hUTAyY25ucTFfU3JNUy1EaUZEMHVaSW42ZFVoYjBLWlBEeE04T2VtdkhTLVQ0TzlpLXFFMjkyV1BDSGRORFR6ZkJ0VQ?oc=5",
+      "source": "더코리아",
+      "date": "Tue, 15 Dec 2026 09:21:21 GMT"
     },
     {
       "title": "인천공항공사, 구글과 '인공지능(AI) 공동마케팅 협약' 체결",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11ZWZacm83WUJKZGJldUM3LW10X0VVakFRNDFxRk1mOHREYjJqOVcyNFpERktsdUxQcXRSQjJqaVNVV2ZjVWlRS3JxSU1nSHoxWUw1b3dhRl9sV2s?oc=5",
       "source": "연합뉴스",
       "date": "Tue, 15 Dec 2026 07:02:07 GMT"
-    },
-    {
-      "title": "\"인공지능은 우리 아이들에게 안전한가?\"…유엔 독립 AI 과학패널, 아동 권리 위협하는 10대 위험 공개",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HTXlYVi03c0szcXNMLXlDX0VDQllvN3pwbFIyTVY2WGl6Uy1vWk5MeUN6V3FZMS1Vc1AxbmZmZFd1OHpSUDkxWUtvaW1jNTBqMU1SeVY5dUFpSVN6aEFKcU5mN2lWQkk?oc=5",
-      "source": "인공지능신문",
-      "date": "Tue, 15 Dec 2026 03:20:40 GMT"
-    },
-    {
-      "title": "포스코DX, HL D&I한라에 생성형 AI 플랫폼 공급",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Oek9FUkJXcE10M2EtbzRuZFJDc1N1dE9PTDBjNWZuTEdCNlYxc2k0Q0hHR1R3TmViRXZjbms3S1JWODYwckl1TVlxeTJKd2x3VllUaDRUY1Rxd0HSAWBBVV95cUxPS0d5WmFWWWd3eU44MlBabEVoNTA4SFdlMmZna3BVYmZkNkszQzIwSl9RS2dSTGVKaFROMTktR19ZUFcya18tZnE3djFyc1BWamNEWWt4TnhEd1Nnbl9KOFo?oc=5",
-      "source": "연합뉴스",
-      "date": "Tue, 15 Dec 2026 00:51:15 GMT"
-    },
-    {
-      "title": "누구나 쉽게 쓰는 인공지능 시대… '모두의AI', 정식 서비스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IQ2swQVhua29FV0VZYjU4WVZERFRLUS13Z1hXU0U0bmd6UWM4Mi1XTi1XT3pBc0UzRERCSElMSmUwT3NibDFvTUJIbk9sUGNOS3RVZWE3dzl2NnlzeS1yVWNpRmx4bVkwUVZJ0gFvQVVfeXFMTXFST21UTVJYSkNzUTBLZ256bnpoUEhUamZueWJsbUc2bENfUFE0M2N1V0JUN3gtWE4wM3c1VUd6R1RsUVBqR3Z3RkppOW9DTy1jLXkybmhXejJiU0FrcGRKZko0aldBUkRaVEswQlY0?oc=5",
-      "source": "뉴스로드",
-      "date": "Tue, 15 Dec 2026 00:12:24 GMT"
-    },
-    {
-      "title": "경북교육청, 인공지능(AI)으로 상상하고 코딩으로 미래를 열다",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10TFktMGxWdFBmSnJGcVpUQnN2c3hfdWwxNDFNSjB3amwxUExwSU1icm1sdV94RzNKUnpYd0NpV1ltQTNrcjhHTHdQMXFMQ3ZOQWljaDdNUGxpMVNGS1R3V3VoV2drQQ?oc=5",
-      "source": "데일리대구경북뉴스",
-      "date": "Mon, 14 Dec 2026 23:26:28 GMT"
-    },
-    {
-      "title": "딥브레인AI, 생성형 AI 안전 엔진 ‘AI 가드’ API 제공···기업 도입 장벽 낮춘다",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fZUNaN0poQ2lkZU5PVHlmTmxvV25UWjY1VEVzOGV2Rlp5cUEtM2N6TnRSbkRKWEhJMmpsSHBtM3BqbVZKdGxhX2NhellTbTloR0ZEUi1BTE41dTRPQ3fSAWNBVV95cUxNV0J2dHUtSTNHLTExdnNkTHRtZ2drdXFaQVYxcHJYT2JjU1FpVFBtWXRsNnNiUFR5b0tEblVzU012emd4b1VuQnJBYmd4Ml9lYUdHc3pmTkdrSXJ5Ui1PWkltM28?oc=5",
-      "source": "스포츠경향",
-      "date": "Mon, 14 Dec 2026 21:32:00 GMT"
-    },
-    {
-      "title": "오픈AI 챗GPT, 실시간 화면 보며 PC 조작…`스카이다이브` 공개",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Rcm5PN3l1dUwxSHp3dXFvVVVrRk8xazdOVnpDd2EzMFJreHNJaWVkNVJiVEdzX0lhdXBkUHVaN2lrQTJHaFVJV2RseGVhN2VJczBTRi1nRFMwWWlFUWJMd1c1VjU?oc=5",
-      "source": "디지털데일리",
-      "date": "Mon, 14 Dec 2026 21:16:51 GMT"
     }
   ]
 }
