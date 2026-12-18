@@ -1,77 +1,77 @@
 {
-  "last_updated": "2026-12-17T15:36:22.206Z",
+  "last_updated": "2026-12-18T15:35:29.327Z",
   "news": [
     {
+      "title": "파주시, '침수 등 재난예방 인공지능(AI) 시스템' 구축에 10억원 투입",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sM0RpakE2T21VLWNKUGlsX29MQklidkFfUEFCQVI1Q1QtOFFaV09ZWFhidjhiQ2d2T2dRS0Z2NklVRGgyYjVOeWpqY0x3ejRGcUtYZDAzRUEzb0JwaktZTUY2RlA?oc=5",
+      "source": "매일일보",
+      "date": "Fri, 18 Dec 2026 08:03:50 GMT"
+    },
+    {
+      "title": "광진구, 행안부 인증 인공지능 챔피언 5명",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1mSHU3U1dkbVpuVWFsSnpnclc1YUVkT3RENlFtV0o5ZllrU3pRU2lLazFQZWxkOGNDckZCT1lPbkNTVVE?oc=5",
+      "source": "디지털광진",
+      "date": "Fri, 18 Dec 2026 06:12:00 GMT"
+    },
+    {
+      "title": "여수시, 인공지능(AI) 종합계획 수립 용역 최종보고회 개최",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wRmdfRzhlc1VMTHg2MFlJNWtCRFVPRzVsRnB6dVVocExTdnRySDB0cjJqNzlySUZHN242Nkw1RG9YTkE5OFcwaklzOG1yMV9WR2dzVEI4Vzl4N1k5NEpsbkZEa1dGR2Rwbmc?oc=5",
+      "source": "한국생활체육뉴스",
+      "date": "Fri, 18 Dec 2026 06:10:46 GMT"
+    },
+    {
+      "title": "구리시, 인공지능(AI)·민관 협력으로 민원 대기 줄이고 재난 대응 강화…적극행정 우수사례 5건 선정",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45azQyRUFSdHl0VDFZcUtxOUo1dlVHR1kzdmJmQ2RmWjkzOUtwVmEtWlVZbF9yMFlzajZRTXVoelYwX3dISkMzM0FxS2pEZHJoODVfSUJ3?oc=5",
+      "source": "뉴스21 통신",
+      "date": "Fri, 18 Dec 2026 06:09:54 GMT"
+    },
+    {
+      "title": "[AI기본법 Ver.2] 딥페이크 생성부터 유통까지 '식별마크' 단다",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96TS1hYWIyYkhVNnIwajJwd01Ta1NmSUFsUkg4MVgzSDVCUVQ1dVJOZHBreFVmZXQxNmxOMTJ3RUdLeXd6ZWZtaUF0Nld1VHNVdTZSNDZFWmtRRDVZMWRrOHVjdHZsYmdi0gFsQVVfeXFMT1IyR0o3UHFhZGstMGxEdzJoTENjU2gtZFlZQzBRaV9VcndDTm1kdDQ3akhsbHF1MFFHY3ZfMHl4N1JUWGM1Yl9aSWdYeGNMejVRMlVHRC1aZFdra3JINzh4ZVZ2R2I3UHB3LVVJ?oc=5",
+      "source": "블로터",
+      "date": "Fri, 18 Dec 2026 05:05:14 GMT"
+    },
+    {
+      "title": "[AI 동행] \"위험한 답변 막아라\"..,생성형 AI로 안전장치 만든 중학생들",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82NnZGVDRzSmhHVVZmaVRaVVhUNVlEem9yUzFQSXA3UjRDRkdYZTlJQnQ1SEFPcFJDRTlFS0FLY2VzVjRXZzJxb0RIQm1wWnhwMlEtag?oc=5",
+      "source": "DongA Science",
+      "date": "Fri, 18 Dec 2026 05:05:00 GMT"
+    },
+    {
+      "title": "로봇 이동경로 짜는 AI, 3분 걸리던 계산 2초로 단축",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94dXBxN0NlX1pwMzVCbEZkT2Racmxld0tFdS1rQ3dOUlJaeXZ2TDNYcm1LcmU5dEdfUE56X3dHMjNMMmkxRm5jRlR1aml6a285Mjc0ag?oc=5",
+      "source": "DongA Science",
+      "date": "Fri, 18 Dec 2026 04:09:00 GMT"
+    },
+    {
+      "title": "정치 선전마저 오락으로 만드는 인공지능…마이크로소프트, AI 여론 조작의 새로운 위협 경고",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BTTBtMjNKMDJuYk82Q3dmMXltY00zMVJsZEJsMUlnVXBhMnNJdW9UMVhLTWJ4N2NmcXFWZmdSTGdVQXlQaWJRNXRYUEdSUzVzZE85TlN2TDRKbmcxcy1ZLTBsN3BNRTg?oc=5",
+      "source": "인공지능신문",
+      "date": "Fri, 18 Dec 2026 00:51:21 GMT"
+    },
+    {
+      "title": "[과기정통부] 인공지능 최고위 거버넌스 『AI전략최고위협의회』 출범",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KOFFiYUxQUWJUeXRpajdGU2xpSTlDRDRHc3hKZWJVZU5yUktRcmF0STEyc3VBU0pPNGI2T1ktRFA1VWRtUW1mSHpPWFBhUmRKQUtOSG1kNU42RWtLZ0JreU9oYzN5dXdOdEtJNll3?oc=5",
+      "source": "Mofa.go.kr",
+      "date": "Thu, 17 Dec 2026 12:26:42 GMT"
+    },
+    {
+      "title": "영상 생성 넘어 스토리까지 완성하는 AI…메타, ‘뮤즈 비디오 2·뮤즈 이미지 2’ 공개",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSMjlweHc0WWdwWkE4YWNSYm1XLS0tMVFBU3B0NGdQMzk4MXJLZ1NSY2ZjUF9VQ2pzRG9fM2N3VUNHQmo1OGhoR2FKcFhMX3c0YWVVZ0p4eGVodFF2RE5SM1Q2Zm14Umc?oc=5",
+      "source": "인공지능신문",
+      "date": "Thu, 17 Dec 2026 10:02:00 GMT"
+    },
+    {
       "title": "제주 첫 인공지능 데이터센터 '디딤 AI데이터센터' 본격 운영된다",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zcVhSWE50N053M296SVFsSzY3MWlxcWxRYzZxY000UHpNQ0RHVjdCY25WQ2szVkxoVTc4aUp5MF9pdUFMalBMMlFubnNLaXBsRjFGOE5zZTg2UVJzdThRLWlrR2ZHNXQ2dElzWTJKREJ3djQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NRW5uSmNLa29wb1dNSjRNTHk5WWtZY2oza2tzTnU0UUh0QzVzMUNqWUd0dTdyUXFIX1JpVGx4WERzektuaERVaU02aFRpNjY1bnJCaVhiM1p2cEkwRFVYNng1QVBBZzAtcEV6Tlp3UlRkQQ?oc=5",
       "source": "헤드라인제주",
       "date": "Thu, 17 Dec 2026 07:58:44 GMT"
     },
     {
-      "title": "인천공항공사-구글, ‘인공지능(AI) 공동마케팅 협약’ 체결",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAteUV2QmlhYkQxUzNPeUdDSFhOdW5TOE9WampaZms5cmNoeUlZMEFuYV9jQk85alFQZ045YVkxSVZZQjU0MVZaNUxCRUlrZFg3ZHRLXzM5V3dYTTZWd1ljd3prNF9sTWc5?oc=5",
-      "source": "오늘의한국",
-      "date": "Thu, 17 Dec 2026 03:36:45 GMT"
-    },
-    {
-      "title": "관세청, ‘인공지능(AI) 챔피언’ 최고 등급 ‘블랙’ 2명 배출",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hNVBTQjlTVGpaWUI0SVFma2h4S2lBOVp6QXBmRDZ6T0xtdkVmbUVMRUVQVW04NzlHSDVxS2pOMEZYSUpnemFUUXFaS0JLa29LejVQd2hocDFzLUE4aU5icG1RLU5SdUVqRVE?oc=5",
-      "source": "Daily NTN",
-      "date": "Thu, 17 Dec 2026 02:56:03 GMT"
-    },
-    {
-      "title": "파주시, '인공지능(AI) 기반 이동약자 맞춤형 대피 지원 서비스 구축 사업' 중간보고회",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PaHJ0cVE0TVRLOHVRMWhxZm9XZ3ZmZWVVYUZqSXh1WHktS2ZhSks0Z1NNMk9lX2dFM24xTzVRNFA4d1ZHMTRnNDBadGJCd3JIQ1FWVHpUNkcyOEZUMFU0eFktQUU?oc=5",
-      "source": "매일일보",
-      "date": "Thu, 17 Dec 2026 01:44:37 GMT"
-    },
-    {
-      "title": "경북교육청, 인공지능(AI)으로 일하는 방식 바꾸고 교육 행정 역량 높이다",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SeF9ZeGhqZXNFQldfNmExcDh0bVk3MEJJSVZkNzBsbFBaSHI5MFh4cXJwbFBGRkJGR21fSGJTenl6WTFjd0FWZFhzMnZHYm9rMnpRNkd4bGxpc0ZnLVI0a0twMTFrUQ?oc=5",
-      "source": "데일리대구경북뉴스",
-      "date": "Wed, 16 Dec 2026 23:21:57 GMT"
-    },
-    {
-      "title": "대학생 구독료 부담 없이 생성형 AI 이용··· ‘대학생 AI 공동구독 지원사업’ 추진 : 네이버 블로그",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdkxubW16cWluaDFoVTgtWUsyc0FKNW9aX2I0dkJJS19aTEZfemtVUk1JWUFnelVaeE4tZXJQNUtuamtEREZ6U2NfZTJZS1o1M1RCcERkUFQ4TmoyelFmX3lwSkZKMy0yZlM1T3ZLMlhOV2p1UWs0Y0VEUlk0d0RJSjVxTVJyckRtdF9sRVl3?oc=5",
-      "source": "Naver Blog",
-      "date": "Wed, 16 Dec 2026 15:54:01 GMT"
-    },
-    {
-      "title": "인천시, 인공지능(AI)·인공지능 전환(AX) 기술혁신 협의체 출범",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xT3BKN0o5ak9QdDZJQU94aENjdk1lakRsaWRkV0hUZVZINE45MjYwVXh6alVSZFZhQUNVZ2YyWFhYTHVDQzczR2N6UkgwSjNpSVJnag?oc=5",
-      "source": "타임뉴스",
-      "date": "Wed, 16 Dec 2026 09:32:01 GMT"
-    },
-    {
-      "title": "ChatGPT와 함께 세계 기록을 경신하다",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1Yi11QlEzRzRZNTR6ZE40M1RQcjVXLU1nX1RoU1FoT2lncnhHakRXa2tubldmbUxVOVFCT2FURzVRclljc2gzVTVaVENMaG1Wc2x3Y21uTnAyV3pYNWV0dzJkV2ZCeDFQZGN5TDR3?oc=5",
-      "source": "OpenAI",
-      "date": "Wed, 16 Dec 2026 09:06:31 GMT"
-    },
-    {
-      "title": "교육부, 2027년 대학 인공지능(AI) 기본교육과정 개발 지원사업 공고 안내",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yYS00SVgwRDB3b21XQWVEZm9hdjR6WXlKYXgybEVMQmIxN3BqZUVKb2RoZ28yV1dnSDBTYXFGUVNkeWRfZnRNcHRSa1YxVWFUZUFfNnpkRkxnb09wbUs2ZzF1cEZoQlRfSTdCYTl3?oc=5",
-      "source": "시민행정신문",
-      "date": "Wed, 16 Dec 2026 05:11:19 GMT"
-    },
-    {
-      "title": "경찰청, 「인공지능(AI) 윤리준칙」 제정 책임있는 인공지능 활용 문화 조성",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16UUcxa2JkZ2pfbDBlU3QzT2hjeXVWTTVDdXhhR3g0cWl4MVVXZGVQbzlVa05TVEJKeVpfWWZISy04UlJraTRqX1E3NU1rNjRqUTFQeGd6bF9fc2RG?oc=5",
-      "source": "한국방송뉴스",
-      "date": "Wed, 16 Dec 2026 04:51:05 GMT"
-    },
-    {
-      "title": "생성형 AI 활용해 변호사 없이 대형 보험사 상대 소송서 승소",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4Tm9MTl8xQ1hya0Y1MDZHTWh2YjFGYWtZb1VzUV95NGNRNFJSRDNCWTVsUmF0RFVrVHdXMDJ3TnlOZHR0elJGR3ZURjVaSVM5d3BRSVpnLWNTYnM?oc=5",
-      "source": "KBS 뉴스",
-      "date": "Wed, 16 Dec 2026 01:23:00 GMT"
-    },
-    {
-      "title": "오픈AI의 ‘Skydive’란 무엇이며, 이를 통해 ChatGPT가 사용자의 컴퓨터를 어떻게 구동하나",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81U2R4MVQ3aGtzLS1QRVVLT1FwXy1uR3VQUnhUaE1HcDRRcmRieWRZTEZhT0RlRXVBTl96aGFxeHd0TjhzSXhlWEVoeGVHbl9pN05fUm5FazlYY0JRV01DcHFrTmt1QWNvWl9CQmtEa1FuOUtCLVE0?oc=5",
-      "source": "TradingView",
-      "date": "Tue, 15 Dec 2026 22:45:13 GMT"
+      "title": "생성형 AI에 데이터·기능 붙이는 기업들… 통신·커머스까지 확산",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53SFdRdUdSd3NqRi1uMUhOQ0thS0VtM2w2Y0lJRmJndk9ZRU9GVVkwdXh4SWtvZjdBV1VQR3JEQVpzc0FHLUgzNFUzaFhucWNTcmJDUVJpbHlxazJCUGJnS0d3?oc=5",
+      "source": "이코노미스트",
+      "date": "Thu, 17 Dec 2026 06:04:00 GMT"
     }
   ]
 }
