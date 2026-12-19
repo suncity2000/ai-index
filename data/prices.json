@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T07:57:35.630Z",
+  "last_updated": "2026-12-19T07:40:47.603Z",
   "source": "OpenRouter API",
   "models": [
     {
@@ -318,7 +318,7 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "price_1m_input": 0.03,
-      "price_1m_output": 0.46,
+      "price_1m_output": 0.75,
       "context_length": 1048576,
       "top_provider": true
     },
@@ -334,7 +334,7 @@
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "price_1m_input": 0.05,
-      "price_1m_output": 0.15,
+      "price_1m_output": 0.19,
       "context_length": 1048576,
       "top_provider": true
     },
@@ -419,6 +419,14 @@
       "top_provider": true
     },
     {
+      "id": "deepseek/deepseek-chat",
+      "name": "DeepSeek: DeepSeek V3",
+      "price_1m_input": 0.26,
+      "price_1m_output": 1.03,
+      "context_length": 163840,
+      "top_provider": true
+    },
+    {
       "id": "deepseek/deepseek-v3.2-exp",
       "name": "DeepSeek: DeepSeek V3.2 Exp",
       "price_1m_input": 0.27,
@@ -443,14 +451,6 @@
       "top_provider": true
     },
     {
-      "id": "deepseek/deepseek-chat",
-      "name": "DeepSeek: DeepSeek V3",
-      "price_1m_input": 0.32,
-      "price_1m_output": 0.89,
-      "context_length": 163840,
-      "top_provider": true
-    },
-    {
       "id": "deepseek/deepseek-r1-0528",
       "name": "DeepSeek: R1 0528",
       "price_1m_input": 0.5,
@@ -461,40 +461,32 @@
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:tee",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
-      "price_1m_input": 0.6,
-      "price_1m_output": 1.45,
-      "context_length": 1048576,
-      "top_provider": true
-    },
-    {
-      "id": "deepseek/deepseek-v4-pro",
-      "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "price_1m_input": 0.89,
-      "price_1m_output": 1.51,
+      "price_1m_input": 0.55,
+      "price_1m_output": 1.4,
       "context_length": 1048576,
       "top_provider": true
     },
     {
       "id": "deepseek/deepseek-v4-pro-0813",
       "name": "DeepSeek: DeepSeek V4 Pro 0813",
-      "price_1m_input": 1.32,
-      "price_1m_output": 3.96,
+      "price_1m_input": 0.66,
+      "price_1m_output": 1.98,
       "context_length": 1048576,
       "top_provider": true
     },
     {
-      "id": "google/gemma-4-26b-a4b-it",
-      "name": "Google: Gemma 4 26B A4B ",
-      "price_1m_input": 0.03,
-      "price_1m_output": 0.12,
-      "context_length": 262144,
+      "id": "deepseek/deepseek-v4-pro",
+      "name": "DeepSeek: DeepSeek V4 Pro 0423",
+      "price_1m_input": 0.88,
+      "price_1m_output": 1.51,
+      "context_length": 1048576,
       "top_provider": true
     },
     {
       "id": "google/gemma-4-26b-a4b-it:tee",
       "name": "Google: Gemma 4 26B A4B  (TEE)",
-      "price_1m_input": 0.04,
-      "price_1m_output": 0.15,
+      "price_1m_input": 0.03,
+      "price_1m_output": 0.12,
       "context_length": 262144,
       "top_provider": true
     },
@@ -515,6 +507,14 @@
       "top_provider": true
     },
     {
+      "id": "google/gemma-4-26b-a4b-it",
+      "name": "Google: Gemma 4 26B A4B ",
+      "price_1m_input": 0.06,
+      "price_1m_output": 0.17,
+      "context_length": 262144,
+      "top_provider": true
+    },
+    {
       "id": "google/gemma-3-27b-it",
       "name": "Google: Gemma 3 27B",
       "price_1m_input": 0.08,
@@ -523,19 +523,19 @@
       "top_provider": true
     },
     {
+      "id": "google/gemma-4-31b-it:tee",
+      "name": "Google: Gemma 4 31B (TEE)",
+      "price_1m_input": 0.1,
+      "price_1m_output": 0.3,
+      "context_length": 262144,
+      "top_provider": true
+    },
+    {
       "id": "google/gemini-2.5-flash-lite",
       "name": "Google: Gemini 2.5 Flash Lite",
       "price_1m_input": 0.1,
       "price_1m_output": 0.4,
       "context_length": 1048576,
-      "top_provider": true
-    },
-    {
-      "id": "google/gemma-4-31b-it:tee",
-      "name": "Google: Gemma 4 31B (TEE)",
-      "price_1m_input": 0.12,
-      "price_1m_output": 0.37,
-      "context_length": 131072,
       "top_provider": true
     },
     {
@@ -675,6 +675,14 @@
       "top_provider": true
     },
     {
+      "id": "google/gemini-helium:batch",
+      "name": "Google: Gemini Helium (batch)",
+      "price_1m_input": 0.75,
+      "price_1m_output": 3.75,
+      "context_length": 1048576,
+      "top_provider": true
+    },
+    {
       "id": "google/gemini-4-hydrogen:batch",
       "name": "Google: Gemini 4 Hydrogen (batch)",
       "price_1m_input": 0.75,
@@ -735,6 +743,14 @@
       "name": "Google: Gemini 2.5 Pro Preview 06-05",
       "price_1m_input": 1.25,
       "price_1m_output": 10,
+      "context_length": 1048576,
+      "top_provider": true
+    },
+    {
+      "id": "google/gemini-helium",
+      "name": "Google: Gemini Helium",
+      "price_1m_input": 1.5,
+      "price_1m_output": 7.5,
       "context_length": 1048576,
       "top_provider": true
     },
@@ -1123,6 +1139,14 @@
       "top_provider": true
     },
     {
+      "id": "openai/gpt-oss-120b",
+      "name": "OpenAI: gpt-oss-120b",
+      "price_1m_input": 0.04,
+      "price_1m_output": 0.17,
+      "context_length": 131072,
+      "top_provider": true
+    },
+    {
       "id": "openai/gpt-6-luna-pro:batch",
       "name": "OpenAI: GPT-6 Luna Pro (batch)",
       "price_1m_input": 0.05,
@@ -1152,14 +1176,6 @@
       "price_1m_input": 0.08,
       "price_1m_output": 0.3,
       "context_length": 128000,
-      "top_provider": true
-    },
-    {
-      "id": "openai/gpt-oss-120b",
-      "name": "OpenAI: gpt-oss-120b",
-      "price_1m_input": 0.09,
-      "price_1m_output": 0.36,
-      "context_length": 131072,
       "top_provider": true
     },
     {
@@ -1835,6 +1851,22 @@
       "top_provider": true
     },
     {
+      "id": "qwen/qwen4-35b-a3b",
+      "name": "Qwen: Qwen4 35B A3B",
+      "price_1m_input": 0.02,
+      "price_1m_output": 0.15,
+      "context_length": 1048576,
+      "top_provider": true
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b:tee",
+      "name": "Qwen: Qwen4 35B A3B (TEE)",
+      "price_1m_input": 0.03,
+      "price_1m_output": 0.18,
+      "context_length": 1048576,
+      "top_provider": true
+    },
+    {
       "id": "qwen/qwen3.7-flash",
       "name": "Qwen: Qwen3.7 Flash",
       "price_1m_input": 0.03,
@@ -1843,27 +1875,19 @@
       "top_provider": true
     },
     {
-      "id": "qwen/qwen4-35b-a3b:tee",
-      "name": "Qwen: Qwen4 35B A3B (TEE)",
-      "price_1m_input": 0.04,
-      "price_1m_output": 0.22,
-      "context_length": 1048576,
+      "id": "qwen/qwen3.5-9b",
+      "name": "Qwen: Qwen3.5-9B",
+      "price_1m_input": 0.05,
+      "price_1m_output": 0.08,
+      "context_length": 262144,
       "top_provider": true
     },
     {
       "id": "qwen/qwen3.8-27b",
       "name": "Qwen: Qwen3.8 27B",
-      "price_1m_input": 0.04,
-      "price_1m_output": 1.35,
-      "context_length": 1024000,
-      "top_provider": true
-    },
-    {
-      "id": "qwen/qwen4-35b-a3b",
-      "name": "Qwen: Qwen4 35B A3B",
       "price_1m_input": 0.06,
-      "price_1m_output": 0.36,
-      "context_length": 1048576,
+      "price_1m_output": 1.96,
+      "context_length": 1024000,
       "top_provider": true
     },
     {
@@ -1896,14 +1920,6 @@
       "price_1m_input": 0.08,
       "price_1m_output": 0.28,
       "context_length": 131072,
-      "top_provider": true
-    },
-    {
-      "id": "qwen/qwen3.5-9b",
-      "name": "Qwen: Qwen3.5-9B",
-      "price_1m_input": 0.09,
-      "price_1m_output": 0.13,
-      "context_length": 262144,
       "top_provider": true
     },
     {
@@ -2115,14 +2131,6 @@
       "top_provider": true
     },
     {
-      "id": "qwen/qwen3.6-27b",
-      "name": "Qwen: Qwen3.6 27B",
-      "price_1m_input": 0.32,
-      "price_1m_output": 3.2,
-      "context_length": 262144,
-      "top_provider": true
-    },
-    {
       "id": "qwen/qwen3.6-plus",
       "name": "Qwen: Qwen3.6 Plus",
       "price_1m_input": 0.33,
@@ -2136,6 +2144,14 @@
       "price_1m_input": 0.36,
       "price_1m_output": 0.4,
       "context_length": 32768,
+      "top_provider": true
+    },
+    {
+      "id": "qwen/qwen3.6-27b",
+      "name": "Qwen: Qwen3.6 27B",
+      "price_1m_input": 0.45,
+      "price_1m_output": 3.2,
+      "context_length": 262144,
       "top_provider": true
     },
     {
