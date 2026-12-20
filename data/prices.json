@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T07:40:47.603Z",
+  "last_updated": "2026-12-20T07:50:50.006Z",
   "source": "OpenRouter API",
   "models": [
     {
@@ -318,7 +318,7 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "price_1m_input": 0.03,
-      "price_1m_output": 0.75,
+      "price_1m_output": 0.6,
       "context_length": 1048576,
       "top_provider": true
     },
@@ -334,7 +334,7 @@
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "price_1m_input": 0.05,
-      "price_1m_output": 0.19,
+      "price_1m_output": 0.15,
       "context_length": 1048576,
       "top_provider": true
     },
@@ -382,7 +382,7 @@
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
       "price_1m_input": 0.1,
-      "price_1m_output": 0.4,
+      "price_1m_output": 0.29,
       "context_length": 1048576,
       "top_provider": true
     },
@@ -518,7 +518,7 @@
       "id": "google/gemma-3-27b-it",
       "name": "Google: Gemma 3 27B",
       "price_1m_input": 0.08,
-      "price_1m_output": 0.16,
+      "price_1m_output": 0.45,
       "context_length": 131072,
       "top_provider": true
     },
@@ -1859,6 +1859,14 @@
       "top_provider": true
     },
     {
+      "id": "qwen/qwen4-35b-a3b:batch",
+      "name": "Qwen: Qwen4 35B A3B (batch)",
+      "price_1m_input": 0.03,
+      "price_1m_output": 0.18,
+      "context_length": 1048576,
+      "top_provider": true
+    },
+    {
       "id": "qwen/qwen4-35b-a3b:tee",
       "name": "Qwen: Qwen4 35B A3B (TEE)",
       "price_1m_input": 0.03,
@@ -1875,27 +1883,11 @@
       "top_provider": true
     },
     {
-      "id": "qwen/qwen3.5-9b",
-      "name": "Qwen: Qwen3.5-9B",
-      "price_1m_input": 0.05,
-      "price_1m_output": 0.08,
-      "context_length": 262144,
-      "top_provider": true
-    },
-    {
       "id": "qwen/qwen3.8-27b",
       "name": "Qwen: Qwen3.8 27B",
       "price_1m_input": 0.06,
       "price_1m_output": 1.96,
       "context_length": 1024000,
-      "top_provider": true
-    },
-    {
-      "id": "qwen/qwen3.5-35b-a3b",
-      "name": "Qwen: Qwen3.5-35B-A3B",
-      "price_1m_input": 0.07,
-      "price_1m_output": 0.75,
-      "context_length": 262144,
       "top_provider": true
     },
     {
@@ -1920,6 +1912,14 @@
       "price_1m_input": 0.08,
       "price_1m_output": 0.28,
       "context_length": 131072,
+      "top_provider": true
+    },
+    {
+      "id": "qwen/qwen3.5-9b",
+      "name": "Qwen: Qwen3.5-9B",
+      "price_1m_input": 0.09,
+      "price_1m_output": 0.13,
+      "context_length": 262144,
       "top_provider": true
     },
     {
@@ -1992,6 +1992,14 @@
       "price_1m_input": 0.15,
       "price_1m_output": 0.47,
       "context_length": 1000000,
+      "top_provider": true
+    },
+    {
+      "id": "qwen/qwen3.5-35b-a3b",
+      "name": "Qwen: Qwen3.5-35B-A3B",
+      "price_1m_input": 0.15,
+      "price_1m_output": 1,
+      "context_length": 262144,
       "top_provider": true
     },
     {
