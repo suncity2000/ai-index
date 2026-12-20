@@ -1,23 +1,35 @@
 {
-  "last_updated": "2026-12-19T14:51:42.180Z",
+  "last_updated": "2026-12-20T15:01:59.529Z",
   "news": [
+    {
+      "title": "수원 청소년들, 인공지능(AI) 정책 만들어 수원시에 제안",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50LWdYbHRPZ2MxTDBaN2JlTmFVYVlDS2ladHY3NTI5VWluak51R2lyNGxCNy1HbXJ0dXhvOW5BVXZnbG4tWGtfVzl0a01EYVZJN1A0RFFIQVkydVFsQlNIMg?oc=5",
+      "source": "경기경제신문",
+      "date": "Sun, 20 Dec 2026 13:47:00 GMT"
+    },
+    {
+      "title": "여수시, 인공지능(AI) 종합계획 수립 용역 최종보고회 개최 > 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yUDhRMXZDM1VrMkluUm83VWJwb2hTc0RJc1A1ajg1OWNURkJHSnZva1ZXdUliakEzYjFwNnpHN0Vqc25uUDVsaGRsRQ?oc=5",
+      "source": "더코리아",
+      "date": "Sun, 20 Dec 2026 10:55:15 GMT"
+    },
+    {
+      "title": "인공지능 윤리, 선언에서 실천으로…유네스코·LG AI연구원, 글로벌 책임 있는 AI 역량 강화",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jcU54cFNlLXZ6OGxXUUNtYWQ1ejhUQmh0N2tUSG51X0txMjJUTVRGQ2tlNXByaXI2LXpqOThFeDhGNHdJdjZ4RDhwMEhWTjU0RG5JRElqUklKT2ZJMVBqdzQ3d1hsMDA?oc=5",
+      "source": "인공지능신문",
+      "date": "Sun, 20 Dec 2026 07:20:34 GMT"
+    },
+    {
+      "title": "인공지능(AI)이 中 7000만개 일자리 뺏을 전망",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aYzdKWndZTC1KdUw5aWtzdW9WRjd0c0lab09FQWJBUDBKREZhT2ZlZFZQV2RDNGRVZThMRGZtak1zMmhMWDIxaWVrU0N3RG5qeUliVXpsSDU3OHpHaXRyQzlDU3Rfc0lFYWU4bGNn?oc=5",
+      "source": "아시아투데이",
+      "date": "Sun, 20 Dec 2026 05:14:41 GMT"
+    },
     {
       "title": "결과로서의 연구, 과정으로서의 연구 — 생성형 AI 시대에 연구를 다시 묻다",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4WGxGN2JVam5hd0Z6X2tkaDF3b0JFRjlnY0sxb3FYVTVIdUNNbWdJVW9KRVlyWEp2ZnlEcFJXVElkMmdOV0lnZkRVZjVBSzNTbThIZkdjdE9fbTd1ZVNtN0xjc3Y0WXRzWXZKUw?oc=5",
       "source": "대학지성 In&Out",
       "date": "Sat, 19 Dec 2026 04:05:13 GMT"
-    },
-    {
-      "title": "수원특례시 인공지능(AI) 정책, 시민 일상 속으로…2027년 추진 방향 논의 > 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1XTG1pSmYtdXpEZDlpRFBkVHhoTFltb1diS1hmRkNOc2ZJdGpUMWhIQXZ4eG12UGtqZ0t3TXJ0YV9Va1lIcXpQdzBhaw?oc=5",
-      "source": "더코리아",
-      "date": "Fri, 18 Dec 2026 22:20:07 GMT"
-    },
-    {
-      "title": "경기도의회 민주당, 생성형 AI로 웹자보·홍보영상 만드는 실습 교육",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE41MTI2NndxelBKaVVqYVVlSG14dmExY3VhWTk2WVhjRWt2Ymw4NjNvSkU2ZWhvZGxIR3laLWZvZF9wTWl5ampCT1VpYmFGQQ?oc=5",
-      "source": "전자신문",
-      "date": "Fri, 18 Dec 2026 12:19:25 GMT"
     },
     {
       "title": "파주시, '침수 등 재난예방 인공지능(AI) 시스템' 구축에 10억원 투입",
@@ -26,10 +38,16 @@
       "date": "Fri, 18 Dec 2026 08:03:50 GMT"
     },
     {
-      "title": "여수시, 인공지능(AI) 종합계획 수립 용역 최종보고회 개최",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wRmdfRzhlc1VMTHg2MFlJNWtCRFVPRzVsRnB6dVVocExTdnRySDB0cjJqNzlySUZHN242Nkw1RG9YTkE5OFcwaklzOG1yMV9WR2dzVEI4Vzl4N1k5NEpsbkZEa1dGR2Rwbmc?oc=5",
-      "source": "한국생활체육뉴스",
-      "date": "Fri, 18 Dec 2026 06:10:46 GMT"
+      "title": "한국환경공단, 현장경험으로 인공지능(AI) 업무혁신 성과 공유",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MUlBwSHJ0ZW9iUHlyT2JWSEh1d0RqaTR5NWdicFRvZkhfSWJ0LVl3UVVacWtuZHdVeHFlVnA0N0R0eHgyRG9XcG1UUjhnRDZ4VTRFVkJ6UWJLUjljM0V3NTJSQkdEd1NxQ1E0a0wyMETSAXRBVV95cUxPcE1lb0ROMzR5ejA5TzVPaG9ZT2I2X05HNkpnOWUtVWFuTlBuMFhQbGRMWUE2MmFDVXdpN2lMdHVTOW0taWJGSE9ySEpzYk8tbFdRZHIwVU5SX19YbW1CVEJYVHZ4alZaQWRKc0xEVUJhYUdyMg?oc=5",
+      "source": "디지털비즈온",
+      "date": "Fri, 18 Dec 2026 07:37:13 GMT"
+    },
+    {
+      "title": "[AI기본법 Ver.2] 딥페이크 생성부터 유통까지 '식별마크' 단다",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1WLUtRckFGWlhhS0tvZmdaVmltVVNUTm43c0NHRkdwSVpUV3hidTF4Q3I0NG9mazl1aWlXNldQYnl3Tkp5UkE?oc=5",
+      "source": "Daum",
+      "date": "Fri, 18 Dec 2026 05:39:34 GMT"
     },
     {
       "title": "[AI 동행] \"위험한 답변 막아라\"..,생성형 AI로 안전장치 만든 중학생들",
@@ -54,24 +72,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSMjlweHc0WWdwWkE4YWNSYm1XLS0tMVFBU3B0NGdQMzk4MXJLZ1NSY2ZjUF9VQ2pzRG9fM2N3VUNHQmo1OGhoR2FKcFhMX3c0YWVVZ0p4eGVodFF2RE5SM1Q2Zm14Umc?oc=5",
       "source": "인공지능신문",
       "date": "Thu, 17 Dec 2026 10:02:00 GMT"
-    },
-    {
-      "title": "인공지능은 인간의 창의성을 대체할까, 확장할까?…美 스토니브룩대·오픈AI, 공동연구 착수",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81aHRTSGFSZURPTEI5TkF0bnF4Z3Y3d01jVDFUQnNVeFpRYjNyM1lkaHlVWnBFX3dScVJndmNpbVMyR0gtdVFBb1ZYSGdodkdObFMtSEJ1cHpPaXVEdWpYRVhKWXdDMlE?oc=5",
-      "source": "인공지능신문",
-      "date": "Thu, 17 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "제주 첫 인공지능 데이터센터 '디딤 AI데이터센터' 본격 운영된다",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NRW5uSmNLa29wb1dNSjRNTHk5WWtZY2oza2tzTnU0UUh0QzVzMUNqWUd0dTdyUXFIX1JpVGx4WERzektuaERVaU02aFRpNjY1bnJCaVhiM1p2cEkwRFVYNng1QVBBZzAtcEV6Tlp3UlRkQQ?oc=5",
-      "source": "헤드라인제주",
-      "date": "Thu, 17 Dec 2026 07:58:44 GMT"
-    },
-    {
-      "title": "국제미래학회·인공지능 글로벌교육원, 'AI 경영 국제인증심사원 및 AI 경영 마에스트로 1급' 과정 제1기 교육 성료",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jS2FXbWk0ekM5NnNYdEt6Z3pfbXJQUTF2SDBGZlU0VkgtdE01UExqQ29fNW5DVXFFb1gwMW1hZHN1UFJxUUFaNlIwVVU4Zw?oc=5",
-      "source": "전자신문",
-      "date": "Thu, 17 Dec 2026 04:31:07 GMT"
     }
   ]
 }
