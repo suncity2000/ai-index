@@ -1,17 +1,41 @@
 {
-  "last_updated": "2026-12-23T16:17:06.295Z",
+  "last_updated": "2026-12-24T16:07:31.485Z",
   "news": [
+    {
+      "title": "경주시, 인공지능(AI) 비서 민원전화에 통일된 응대 기준 적용",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyTU8zSG5Cdy1TSGs2dUhfYk95MlVQNjN1TDlkNVJDSjFBSmsxRXZSd3paZjRZQ3ZKdTFlQjBzOWZ5bGZTeWFiZ3VXbmZkdFBRNUFYMUNFRXo3dkVJTlV6QmJ3eHZsdkp4U1Bz?oc=5",
+      "source": "프레시안",
+      "date": "Thu, 24 Dec 2026 08:40:26 GMT"
+    },
+    {
+      "title": "‘인공지능(AI) 일잘러’ 한자리에…우수과제 17개 팀 시상",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03VFpxdDRIOGU0SmRJMDBRWkFBaTZYZlBGSEd4SmNtWEgwUk5iLU1oQVo1bjdWTmptUFFYbENaVzFpQWdCd0p4dng1SzNRbF9XckwxT2dzRDVoTGNibDl3RlNRaUViOG9V?oc=5",
+      "source": "제주환경일보",
+      "date": "Thu, 24 Dec 2026 07:51:49 GMT"
+    },
+    {
+      "title": "“중국 생성형AI 사용자 7.1억명…숏폼드라마 시청자 7.7억명”",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yMmgzTWstZzJJVEpjZTZlTjUxd0NkZUNXbUx0a3ZzVzlGSkdaUjh5OHJCc3JRMEJJYkVHOThOSkVPak14TUp1dDVoY1hMVm9YQzBuWFFuNVRZNms?oc=5",
+      "source": "KBS 뉴스",
+      "date": "Thu, 24 Dec 2026 03:45:00 GMT"
+    },
+    {
+      "title": "서울시, 청년 50만 명에 고성능 생성형 AI 1년간 무료 제공…내년 1월 4일부터 신청",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Zb2FTN2VZdHJUcnVwM3NuaVh3REFnNmE4eVpJT3JBbWxTVTk4NWZpQ2h4WHBaaWRQVmdKenhaUkJ4ckNIOHFaelpubHZKSDZ0bVBRYjg2QmpQSUJzci1kT0tmZTJsOUU?oc=5",
+      "source": "인공지능신문",
+      "date": "Thu, 24 Dec 2026 02:25:00 GMT"
+    },
+    {
+      "title": "2026 대한민국 농업, 인공지능(AI)을 입다",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LYzdmWHlCSVJHM1hDQlFUYWMtZlZvMkFLS2E1aEpWekZJaldCelZNVmIycXhJQ3VjVTZQUUVVcEJkNmFnOEVwY3B1ZWVFNTQxMXJLVWpBX0lUZUdQakJ3cDdub2c2OEJHdV8wc293?oc=5",
+      "source": "농업인신문",
+      "date": "Thu, 24 Dec 2026 01:31:11 GMT"
+    },
     {
       "title": "이지스자산운용, 임직원 300여명 대상 생성형 AI 실무교육",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0VzlHaG9samJnN1NfRFpMekZEdnYzY2g5Ym1yMFBuaGdSVnhoaGo3TmdpVDVqOFJkTC0wbjJNcHg5bmhRdzFNWGJxRVE2OE1tbHExRS1GYmQtOVlPWEZGQ1FiT0l1YmVu?oc=5",
       "source": "FETV",
       "date": "Wed, 23 Dec 2026 06:42:38 GMT"
-    },
-    {
-      "title": "[제주] 인공지능(AI)이 서류를 살피면, 행정은 사람을 본다",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oY29jM0xTY3Mza3BZY2Jna3Q2X0tTeVdTempNenpzbWxwYmtIaE5COVhWa0pyd0xCUFBPVVBEeEdYUFBwZF95Z2xJdFYzMDRaeUlNT09zQ2NIUl9ZSFZyODF4Nmg3YnBFVGs2Y0hPSGtXdw?oc=5",
-      "source": "월간친환경",
-      "date": "Wed, 23 Dec 2026 05:38:28 GMT"
     },
     {
       "title": "이지스자산운용, 전 임직원 대상 생성형 AI 실무 교육",
@@ -20,16 +44,16 @@
       "date": "Wed, 23 Dec 2026 04:41:03 GMT"
     },
     {
-      "title": "관악, 인공지능(AI) 행정 혁신 통했다",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hZ0lneXFlWFhPaElRS2dFandXVjVyYVRydVo3MDNtSzBWTUN6Y3VYRzl6YzNidWhzMmF1N2FRZU1sSlphYmduRF9HN0F4ZUVKaUNCYWsxblRKRzV1MkdXY1pUaXppM2NOM3o4Y9IBb0FVX3lxTE00aFo1X3NUUG9JdUJGaUlULVg5UXotZ0xzMWpzZzk5Z2RjUkd0Q2ZDaGtDQV9la05pLTQ0dURpTXg3c3VFMV9IUUZXYU1Ua3RCVnlhZldvZ1lnNEdvTGwzTjhuWmRONkp0SmJuYlktSQ?oc=5",
-      "source": "서울일보",
-      "date": "Wed, 23 Dec 2026 04:30:17 GMT"
+      "title": "베트남, 인공지능(AI)이 고용시장 ‘다이아몬드형’으로 재편",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13WEhwUUNXeE54bnNoNWVkWm1xMllZVDZUN3hkSmU5ZENpLXg2a3JneHctcGN6Zy1ldDU2a3UwZ1lTTy1EYkFUUk1CS2wwSDVCQTNhN3lnRVRzTm5KczgwbW9aMDBpUQ?oc=5",
+      "source": "KBS 뉴스",
+      "date": "Wed, 23 Dec 2026 03:46:00 GMT"
     },
     {
-      "title": "2027년 인공지능은 어디로 향하는가?…IBM, 글로벌 전문가들의 AI 전망 23선",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVU3l2enBjZ21tRjl5VmtPLVRtVy1RbkZkT3U0WkpWYXlSUXVhVTFDMWNiYzB0VkQ3Q2h2ME5ESU9HMEtuRzN3SU5EZVViMlBMSjE5d2E5SjlXZ1g1OGl6Q1hBbjgwelU?oc=5",
+      "title": "인공지능 시대, 인간의 통제권은 어디까지 보장되는가…군사·공공 영역으로 확산되는 AI 거버넌스 논쟁",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iaEttWnBTemRrSkduUlJicHNvUTBnTFhic1diWVU3LW1pV0lLdVBObm5EbnE5SFhrUC1JSzV1M1dHM0EyTWZQdzduRW9pZkJGbWREV0RkcE9wUV90STUtbVZmNUoxc00?oc=5",
       "source": "인공지능신문",
-      "date": "Wed, 23 Dec 2026 02:03:20 GMT"
+      "date": "Wed, 23 Dec 2026 02:49:46 GMT"
     },
     {
       "title": "관악구, 인공지능(AI) 행정 혁신 통했다…정부 평가 '우수'·특교세 1억 원 확보",
@@ -48,30 +72,6 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUlo1QXJsdDZ2VXRvR0gyVURoMng1MFRCYkoyZWk4OTV0Y3NpTmtjSnIxWXpHSHRLZWJmX3BVWXZySm50eTV5Unhoa1hid21iVS1SMTliaWRWbDZ6VzA5Y1FDUnhzd1E1OU9kT0JjOERFcDVPV004SE9Nb0tHQnpHUw?oc=5",
       "source": "경기헤럴드",
       "date": "Tue, 22 Dec 2026 22:50:11 GMT"
-    },
-    {
-      "title": "OpenAI, GPT-6.3 Astra와 금융 검색 기능을 ChatGPT에 도입",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbGlWZFlJODBnV0hlazV0X3MwdWNLRWltNG5MSzU2cVhQQ2FvTUdqQmt4QllTUS1tS01sN1VOZERMbld3OWd6VXdRS0pFTlN4TDVXVU84VlJDeWFjR0tjREZscm9VX3NaSXBncDY2bjFrOURDSFFOQXdhTlpZVVUxeVlVWjVybDA1bUE5Nw?oc=5",
-      "source": "Unite.AI",
-      "date": "Tue, 22 Dec 2026 19:29:04 GMT"
-    },
-    {
-      "title": "안양시, 인공지능(AI) 도입해 개선 사례 평균 업무 시간 85% 단축…2026 인공지능(AI) 성과 보고회 개최",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PdW1qVUhON2lCTFVXblV4aU9tWVU5dTgtZE9qZm9Eb0ZLMk5fcjdXNGwxeXJNOFdhZWtOaDBrdFBBM25ocVJBaWpQRQ?oc=5",
-      "source": "더코리아",
-      "date": "Tue, 22 Dec 2026 11:28:52 GMT"
-    },
-    {
-      "title": "중국 기업들, 가성비 강조 인공지능(AI) 모델 공개",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xTy1kbERpVVJGeHh1RUpmakpnSHo2Zm9IdjdaWGdKdWxhcEppaVI3dkNKcjJjN294OG9BdzhaQ3hsN0xmOGVmSEYwckdza09ucTdXQjdQWnN3ckU?oc=5",
-      "source": "KBS 뉴스",
-      "date": "Tue, 22 Dec 2026 09:38:00 GMT"
-    },
-    {
-      "title": "오픈AI, 통제 벗어난 인공지능 에이전트 실험 중단",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EVXV2SURVSU1neVNQWTFqUmp3eTdFZGpDWDBnTndWa194QnVLVjAzNVdZVWc0eV9aSTJFSjM2N1k2cUdEdTdoREZ1VzkwQks4bURsWldkdFcxUjlJcGfSAWNBVV95cUxPZlFmNENCY19PWC1RUVBfSXpZMnpOdXdLVGx1SGhUM3ZRenBRZlpKSnRHYk12UW8yWGV6cEZFMTZfZnU0bGtaaG1nQXIwSFlBMkJjazhPN0txc3N2VlpPQTN3eG8?oc=5",
-      "source": "BBC",
-      "date": "Tue, 22 Dec 2026 06:13:37 GMT"
     }
   ]
 }
