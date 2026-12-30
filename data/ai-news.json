@@ -1,11 +1,41 @@
 {
-  "last_updated": "2026-12-29T16:56:35.614Z",
+  "last_updated": "2026-12-30T16:48:26.078Z",
   "news": [
     {
-      "title": "김포시, 한국산업기술시험원과 손잡고 인공지능（AI） 산업육성 본격화",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE40MG9KT2RhQnBKQVBBMXhMVkFVOEdYRzRtZ3lESUFzUURseTByYmFEbC0tY1RybWhLejd3V0dlMERzVHZpNzk0blBB?oc=5",
-      "source": "경기평화신문",
-      "date": "Tue, 29 Dec 2026 08:47:00 GMT"
+      "title": "인공지능(AI) 속도조절론의 뒤 풍경[아침을 열며]",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1scmZHSEVaTHVpdUFUenVEVzVoUU1aaEdwSURPRTZHaXBMUnJsLUVhcVMzVlZPbWNqOVNmOUpOWDhzcnYyM1pMWnNGVGhIZDBVaUFWdldWc21OTDRpWEN2UERxUWwwdnJBTzlVX0dB0gFzQVVfeXFMTzZuRlI5ams4dHJIUm9PTUVIMXlXdXRqQlY0Y1kzZmxIWXdFMlFJM09iSFNRSFdOTldTbzZiNmJEa3FnV3JCRDBHTlBlZDRzajF2TGZvNVlLOG1Id3VQcF9MdEdtOFQ1Ny1OSnNWQWRLeFJQMA?oc=5",
+      "source": "한국일보",
+      "date": "Wed, 30 Dec 2026 15:00:00 GMT"
+    },
+    {
+      "title": "전기안전공사, 국민 체감형 인공지능(AI) 서비스 본격화 한다",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE14dGdVWEd2S2JOOW42bWpNckhjMEVsUG03dTUtNmoxd0ZCMTRVNnR0R3VTdTlKa0pINi1rZkI3NHp1VzBwaUZpdGVNdUFCa3Y1akRYd3o4dXpsM0FCcnFwaWtoRG10TzlmME02eVQ5TmV0QQ?oc=5",
+      "source": "에너지데일리",
+      "date": "Wed, 30 Dec 2026 07:47:19 GMT"
+    },
+    {
+      "title": "[그래픽] 공공기관 콜센터 인공지능(AI) 비서 전화상담 주요 가이드라인",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GcmgwdDdER094blFUUFVMdnM0RzJFczM0d2FCWTZia0x3ZDJRRXpuNVJoQU10OW5hRE1vTll0QlZ1Q3NKTXJ5UmE5bThSWUJFYkV4V0J6OFdBNTjSAWBBVV95cUxOQjIxNmhlOEVWY2t6OWdrQ3NPZDFHWGhWWldGLWdrdFlaT2kwOXJzQ0Y2RWdnZ3BsMUtIbUpod0pRZ09qV3gyTi01dkVfUHBaOVgxTEtqTlRzM2pUNWFLNVY?oc=5",
+      "source": "연합뉴스",
+      "date": "Wed, 30 Dec 2026 05:36:59 GMT"
+    },
+    {
+      "title": "“채용·인사평가 AI에만 맡겨선 안 돼”…일터 인공지능 윤리원칙 발표",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kaEpPQlNqLW1NRVZ5bkQxZHRoYkxfdWY5eGc3aWoxVHZHeXFxU1loS2JaNVJTMXJXSzhRc1NBZ1p4Zm9HalFqOWhOVW9JTHlYSnM2SHhiSXVXd9IBX0FVX3lxTFBiNi1QVWN6WEtZa3oyclkzdXVRQ3RnNWtVLVc5QTk5czFJNkxtd1ZFdWVDYmNEdGc5VnAwUHZuejdrM3pZbHQyalNWdHRtcGQtbjhlSFRSWUJfdTFTOUs4?oc=5",
+      "source": "경향신문",
+      "date": "Wed, 30 Dec 2026 05:11:00 GMT"
+    },
+    {
+      "title": "과기정통부, 인공지능기본법 대응 ‘고영향 AI 검·인증’ 안내서 배포",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pZmk0ZWpHakhBbi1PSGdkWVpWNmVEcDczOWt1UDl5Q3VrNVZHSkRGVVBtWkFJRmRPVHVUdUsza2ZYUnJpMkhtdldvbEsyQzd0alhiaEp4ZFpWSVNxbGNFNUtvS2ZUbHhtQng4?oc=5",
+      "source": "보안뉴스",
+      "date": "Wed, 30 Dec 2026 03:00:00 GMT"
+    },
+    {
+      "title": "\"산업 전문가를 AI 혁신 리더로\"…고려사이버대, 인공지능대학원 개원·첫 신입생 모집",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mSmNhWEw5WmdpQjQ0cWh2aDd3Y2pXU3F3SE1hMG1tNjVtVk56ZmwxV29uLVFNdjVjWGQ5Nk8tdHZuMTJpSlVfc19iUnV3TXQ1c2tETDhRbnlvV3puajZZX0d5TWtUUkE?oc=5",
+      "source": "인공지능신문",
+      "date": "Wed, 30 Dec 2026 01:54:16 GMT"
     },
     {
       "title": "교육부, '생성형 인공지능(AI) 활용 안내서' 배포",
@@ -20,58 +50,28 @@
       "date": "Tue, 29 Dec 2026 07:00:00 GMT"
     },
     {
+      "title": "[2027 AI-DLP 솔루션 리포트] 생성형 AI 확산에 맞서는 새로운 방패 ‘AI-DLP’",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kczRsYXBsOXVhS0dDTzN1VzRGZzVMVFNubjBlYnNwME1waFNRazVXQzR4R3NMczI2VXc0bDY1UE5oVTZzTFJ1T20zeW1CTkg5TjdxeVBNZUNkWVQzMXByMDY2bXRhSnZYa2tj?oc=5",
+      "source": "보안뉴스",
+      "date": "Tue, 29 Dec 2026 06:47:00 GMT"
+    },
+    {
       "title": "「국방인공지능법안」 입법 동향과 전망",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01QWRvamJsNVpqMk56SFYtM2t3WmZCdFZfTUFrNFRHN3hsLVdHQUtKRjJ1bndoTkRMTjRoYXFudTlKQkp5cEgzcVltUHpmTG1lYXQyRXgyalQ5Tk4ta09BT2F0WWVIU1lsQ083REJ30gFyQVVfeXFMT0pXRVNlOFR1Vmxtc0Jic1RVend1OXZDTlNzZlpEWWVWX2VfR2NuRUllekJydHJUVkNiMXRMcjNfQ3h3aTdOZE1xQmlUQ1hUNzZ1T3RDSmZjQzBwMmpzd0g2RWRoTVRiWmhoNDF0MFFoMXhR?oc=5",
       "source": "법률신문",
       "date": "Tue, 29 Dec 2026 06:32:00 GMT"
     },
     {
+      "title": "생성형 AI 시대 창작자 권리 보호 강화…카카오, 이모티콘 창작자 저작권 교육 무료 강좌 공개",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9saFpCbjFLMFYzMWUxcTR5bzdwMTcyUXEzWENoNlZVTzF5aGtBRWdWWkhwSDNnaGE4UnFEYkV5cEhaOFRSdEFSV2liT1BtNDhxd2tQOGYtdzNBTmRpVHFGcF8zaWNXNEk?oc=5",
+      "source": "인공지능신문",
+      "date": "Tue, 29 Dec 2026 05:03:26 GMT"
+    },
+    {
       "title": "카카오, 이모티콘 창작자 교육…생성형 AI 저작권 분쟁 예방",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpUzhXc2I0cUV0NjJVZXhBQkZBTE43ejZ2YkhtcTVSOUdQR3JZSlhhT0hGbnk5MU1xSkdCQzE0aGk1YmNzYjd1VmtsTkF2dw?oc=5",
       "source": "전자신문",
       "date": "Tue, 29 Dec 2026 04:41:08 GMT"
-    },
-    {
-      "title": "인공지능 시대의 기술 봉건주의…AI가 창출한 부는 누구의 것인가?",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xZ2hIXzJkaGc4djhfZHZMczNFRnBKaldNc1NtVU1qVVRVb1dzRC1pdkF2V2tXZGlGdEt3aDI4THo2V25lRUtQa2JtRXlIVndvd0NmYlRDVk5nbkp5WkNTNE8xVHhKTzA?oc=5",
-      "source": "인공지능신문",
-      "date": "Tue, 29 Dec 2026 03:18:12 GMT"
-    },
-    {
-      "title": "“묻기 전 스스로 생각하고, 개인정보 입력 금지”... 학교 생성형 AI 활용 기준 나와",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUV3pETnpLOENiZF84anF6Z05vSU9CQkdtMUtrUDlGZmcxVW80Q05iZl9TX0pqdHljWHpBaVlaSkwzVDR6ZF93Z2trZ3FUTm1qd0plUmdVT201S2dHM3ZhbElPOWNwcEFtVFc4?oc=5",
-      "source": "보안뉴스",
-      "date": "Tue, 29 Dec 2026 03:00:00 GMT"
-    },
-    {
-      "title": "함양군, 인공지능(AI) 활용 산불 감시체계 구축",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PWFNwd0tTY3ZRZDJZeXZoZGt2M0hOS3VkNjJjMHJDczRFSUhmeWt0dzUzamMzM2hlOC1PbmlDTTFtcEZ1dU5hbUN3a3FsZS11czJwUlh2ZlQ4UnVFbm4xMHV6aDZuQzRv?oc=5",
-      "source": "미디어팜",
-      "date": "Tue, 29 Dec 2026 02:31:14 GMT"
-    },
-    {
-      "title": "인공지능산업융합사업단, AI 스타트업 미국 진출 지원",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nM2YwdmwtR2F3dkV2b0c1bnJXUko2eGtfbHpIUGREeVN6MG9xam9JSjJVMmFWZHY0dGQ0UkNmeHJ6TVJSTGh4THF6OHVMRjFndnZLSEpjdWg5WU3SAWBBVV95cUxNaS1VTy04ZEM3MHZfLXFSRVBTQVFMUlFjX0RmQnJRclN2eG9JeG1KeDhMRXZJUlgyTTJSMG55ZWdQX1d2c3RJWE1KX2ZRY2xIMlpEc1JsN2c2aEZPdWlCLXg?oc=5",
-      "source": "연합뉴스",
-      "date": "Tue, 29 Dec 2026 01:31:48 GMT"
-    },
-    {
-      "title": "3명 중 1명, 생성형 AI 활용해 건강정보 검색",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wRjdZX25mRDVONkw2aDVoX2lQZGJRajlhZVVISUxPM1QxV25qNjdrcXctNWVHX0R3Q3NDRWFhY2Y4VDg4cUNObG9IalN3WTF2V2xvTDJVQVBRb0t6UEVPU0kxZlJveElna2c?oc=5",
-      "source": "병원신문",
-      "date": "Mon, 28 Dec 2026 08:46:29 GMT"
-    },
-    {
-      "title": "용산구, 인공지능(AI) 챔피언 최고 등급 '블랙' 배출…스마트 행정 선도",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16X1drNzhEVkpfNlhwOXgwNHpCTEFHWi1SMWw2bWFYZU1xcnUtc1hjWjlBUnB6ZXlSRFc0OXJFWWl3Q0RiS3dDQnNFXzd4SEgtVXFqaXkzMlhOLVd0QmM4RUlGWi0?oc=5",
-      "source": "국제일보",
-      "date": "Mon, 28 Dec 2026 08:03:54 GMT"
-    },
-    {
-      "title": "\"AI가 수학 난제 풀수록, 수학자 몸값 높아진다\"",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWNWNfQk1DLTZSY3M4azJ2RkJ2MXc0dDNGcWhWbXhfbkozdm1HN3dTOTB4YmhfdENtS0p6NHFDQlJGdV8zYklneVQ2M3l3U0s2ektuTw?oc=5",
-      "source": "DongA Science",
-      "date": "Sun, 27 Dec 2026 22:00:00 GMT"
     }
   ]
 }
