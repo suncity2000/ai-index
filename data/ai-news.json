@@ -1,23 +1,41 @@
 {
-  "last_updated": "2026-12-31T16:58:00.431Z",
+  "last_updated": "2027-01-01T17:05:31.945Z",
   "news": [
     {
-      "title": "과기정통부, 인공지능기본법 대응 ‘고영향 AI 검·인증’ 안내서 배포",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pZmk0ZWpHakhBbi1PSGdkWVpWNmVEcDczOWt1UDl5Q3VrNVZHSkRGVVBtWkFJRmRPVHVUdUsza2ZYUnJpMkhtdldvbEsyQzd0alhiaEp4ZFpWSVNxbGNFNUtvS2ZUbHhtQng4?oc=5",
-      "source": "보안뉴스",
-      "date": "Thu, 31 Dec 2026 09:48:00 GMT"
+      "title": "[김대호 진단] 미리 가 본 CES 2027... 인공지능 AI 운명의 갈림길",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSFlGS0xjN2pHR3JMVy1RNHFEWXZHeEhkVVJabGZXb3dETENaUEZyNTExWHRhVzhvU2VxU2haQXpFRXdkNnpqd3NDeE5IQ1B2ZmlFTHNEdXpqdFBCWl9sSW10dDVFR2lBcTJVQktDWVIySVN0YUFhd1dTeHhPNEVybmdkdXY?oc=5",
+      "source": "글로벌이코노믹",
+      "date": "Fri, 01 Jan 2027 15:00:00 GMT"
     },
     {
-      "title": "[노성열의 AI경제] 인공지능이 우리에게 던진 질문, ＂인간이란 무엇인가＂",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sNlpVLWhrSmxwWmRiYkFkb2M5dWtkRzFGcGF0VnpGeUlVM0xNcEN2WXpWQkpxbjVMdVZpRmtTN3VQXzRaUnNsSURQLUlzclFCNTNZ0gFTQVVfeXFMTmw2WlUtaGtKbHBaZGJiQWRvYzl1a2RHMUZwYXRWekZ5SVUzTE1wQ3ZZelZCSnFuNUx1VmlGa1M3dVBfNFpSc2xJRFAtSXNyUUI1M1k?oc=5",
-      "source": "KPI뉴스",
-      "date": "Thu, 31 Dec 2026 07:42:27 GMT"
+      "title": "문체부, 생성형 AI 저작권 상담사례집 발간",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zSzhtN2l6X3BzdkV6MUR6c0dzZjdILWxlOXJoN0o0aU1qUE5vaF9OUmZGLUNndEQ3c2szMTFZR01icG5tWFlxVWMtXzc4QQ?oc=5",
+      "source": "디지털포용뉴스",
+      "date": "Thu, 31 Dec 2026 23:19:21 GMT"
+    },
+    {
+      "title": "[2027 신년특집] 인공지능(AI)이 바꾸는 뷰티산업의 생존과 미래",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5eXIwWTE0TXhWM1pyYlMtdWE0a2tZT3ZhX09SbzkyZVZLNTN6a2tqWnhYYjZXaTBDLXc2Vy00TG1zSkhnRllsVHdjZV9ITjhNOHZMRXV5VEFXMjVuUmxlTE94TQ?oc=5",
+      "source": "코스모닝",
+      "date": "Thu, 31 Dec 2026 21:02:24 GMT"
+    },
+    {
+      "title": "ChatGPT Desktop, 학습과 분석을 꺼도 로컬 코드가 전송될 수 있음",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NemU4Zl9pSlVYZzRpREJsaWh0VjR5dEFRd0NjXzl0bWJXYVJnaVJWdFFpSnpuNmVKWXJpa3o5WXFuMFI1Z0lZVGVTOA?oc=5",
+      "source": "GeekNews",
+      "date": "Thu, 31 Dec 2026 16:37:44 GMT"
     },
     {
       "title": "철통 요새 짓는 AI 억만장자들…‘인공지능 재앙’ 대비하나? [월드 이슈]",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVSTJiN0NmYWZIQnBHU0VxOHB4UVNQSWZMS1ZoX3BLcy1FVGRyd1FVMDVNVGFDSEpZcXg3VjhaOVQ1ZHhXZzYyTDNzMW1ZQnhERVlXbl9kNzBHZFR1NWYwbWs5OENQdw?oc=5",
       "source": "KBS 뉴스",
       "date": "Thu, 31 Dec 2026 06:20:00 GMT"
+    },
+    {
+      "title": "초·중·고등학교를 위한 생성형 AI 안전하고 올바르게 활용해요! - 전체 | 카드/한컷 | 멀티미디어",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcGZtRHJwSU1RaEFHLXc3MVg1Q2RJRFJLRm1ia0dGMW40dVR5UE5FSWtRWklIbnFMeUVFSlBmeVUtaDZHc09idGIwV1Nid1hpdWwwNldMM1Jacl9NZ1JSOGtkb2JhTU1KMmRvRkM0LWM1ZVhhcUNCMnJNWEg2eFdocXdfU1I1SGhTOEVr?oc=5",
+      "source": "대한민국 정책브리핑",
+      "date": "Thu, 31 Dec 2026 02:42:36 GMT"
     },
     {
       "title": "생성형 인공지능(AI) 활용 과정의 저작권 쟁점 담은 상담사례집 발간",
@@ -50,28 +68,10 @@
       "date": "Wed, 30 Dec 2026 15:00:00 GMT"
     },
     {
-      "title": "[2027 AI-DLP 솔루션 리포트] 생성형 AI 확산에 맞서는 새로운 방패 ‘AI-DLP’",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kczRsYXBsOXVhS0dDTzN1VzRGZzVMVFNubjBlYnNwME1waFNRazVXQzR4R3NMczI2VXc0bDY1UE5oVTZzTFJ1T20zeW1CTkg5TjdxeVBNZUNkWVQzMXByMDY2bXRhSnZYa2tj?oc=5",
-      "source": "보안뉴스",
-      "date": "Wed, 30 Dec 2026 12:29:00 GMT"
-    },
-    {
-      "title": "전기안전공사, 국민 체감형 인공지능(AI) 서비스 본격화 한다",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE14dGdVWEd2S2JOOW42bWpNckhjMEVsUG03dTUtNmoxd0ZCMTRVNnR0R3VTdTlKa0pINi1rZkI3NHp1VzBwaUZpdGVNdUFCa3Y1akRYd3o4dXpsM0FCcnFwaWtoRG10TzlmME02eVQ5TmV0QQ?oc=5",
-      "source": "에너지데일리",
-      "date": "Wed, 30 Dec 2026 07:47:19 GMT"
-    },
-    {
-      "title": "[그래픽] 공공기관 콜센터 인공지능(AI) 비서 전화상담 주요 가이드라인",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GcmgwdDdER094blFUUFVMdnM0RzJFczM0d2FCWTZia0x3ZDJRRXpuNVJoQU10OW5hRE1vTll0QlZ1Q3NKTXJ5UmE5bThSWUJFYkV4V0J6OFdBNTjSAWBBVV95cUxOQjIxNmhlOEVWY2t6OWdrQ3NPZDFHWGhWWldGLWdrdFlaT2kwOXJzQ0Y2RWdnZ3BsMUtIbUpod0pRZ09qV3gyTi01dkVfUHBaOVgxTEtqTlRzM2pUNWFLNVY?oc=5",
-      "source": "연합뉴스",
-      "date": "Wed, 30 Dec 2026 05:36:59 GMT"
-    },
-    {
-      "title": "\"산업 전문가를 AI 혁신 리더로\"…고려사이버대, 인공지능대학원 개원·첫 신입생 모집",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mSmNhWEw5WmdpQjQ0cWh2aDd3Y2pXU3F3SE1hMG1tNjVtVk56ZmwxV29uLVFNdjVjWGQ5Nk8tdHZuMTJpSlVfc19iUnV3TXQ1c2tETDhRbnlvV3puajZZX0d5TWtUUkE?oc=5",
+      "title": "인공지능은 무엇을 학습했는가?…2027년 AI 데이터 투명성이 새로운 경쟁력이 된다",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zak9jTXZCZk5McTF4MlpHSXBScklaZEp0Y1FxQU51YVdTSEJONVJtSWRnYWZoSXExaEMwMnluUkxka0Y3Wlg3RjRkUTFSNmZwSHZ4WW52NGk4a093NWZTcGpXUEU4OXc?oc=5",
       "source": "인공지능신문",
-      "date": "Wed, 30 Dec 2026 01:54:16 GMT"
+      "date": "Wed, 30 Dec 2026 08:00:00 GMT"
     }
   ]
 }
